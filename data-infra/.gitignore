@@ -1,0 +1,33 @@
+# Standalone review copy: source tools and tests stay visible.
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated Python / Airflow / Spark runtime
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+logs/
+airflow.cfg
+airflow.db
+.sparkStaging/
+metastore_db/
+derby.log
+
+# Keep only the reviewed reference tree under data.
+data/*
+!data/mvp/
+data/mvp/*
+!data/mvp/reference/
+
+# Collection, processing and handoff outputs, not source code
+sample_data/
+tmp/
+team_handoff/
+scripts/auction_output/
+validation/
+*_smoke/
+*.local.*

@@ -1,0 +1,74 @@
+# Standalone portfolio review repository: 02-special-nongdam
+
+# Secrets and local environment (only sanitized templates may be tracked)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies, caches and generated builds
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-tmp/
+.mypy_cache/
+.ruff_cache/
+.gradle/
+build/
+dist/
+coverage/
+htmlcov/
+.coverage
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Private review documents, logs, database dumps and backups
+*.docx
+*.log
+*.dump
+*.sql.gz
+*.backup
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+exec/
+
+# Runtime data and trained artifacts; source/reference CSVs stay reviewable
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.pkl
+*.pickle
+*.joblib
+*.cbm
+*.onnx
+*.pt
+*.pth
+*.h5
+
+# Special NONGDAM: collected/processed data and model runs
+/data-infra/data/raw/
+/data-infra/data/silver/
+/data-infra/data/gold/
+/data-infra/data/processed/
+/data-infra/data/runtime/
+/data-infra/tmp/
+/data-infra/logs/
+/catboost_price_forecaster/outputs/
+/catboost_price_forecaster/artifacts/
+
+# Keep reviewed documentation even if a global ignore contains *.md
+!*.md

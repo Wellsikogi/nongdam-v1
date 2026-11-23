@@ -1,0 +1,577 @@
+@import 'tailwindcss';
+
+/* ============================================================
+   Gmarket Sans — 제목용 서체 (G마켓 공식 배포, SIL OFL 라이선스)
+   출처: https://gds.gmarket.co.kr/brand/typeface ("누구나 아무 제약 없이
+   쉽게 사용할 수 있습니다" — 개인/상업 모두 무료, 수정·재배포 가능)
+   원본 OTF/TTF를 받아 자체적으로 woff2 로 변환해 /public/fonts 에 셀프호스팅한다.
+   ============================================================ */
+/* Original font file withheld; use system fallback. */
+/* Original font file withheld; use system fallback. */
+/* Original font file withheld; use system fallback. */
+
+/* ============================================================
+   농담 — Design Tokens (Tailwind v4 CSS-first 설정)
+   출처: 농담 컬러 시스템 문서 (WCAG 대비 검증 완료)
+
+   구조
+   1. :root / dark  → 테마에 따라 값이 바뀌는 "역할" 변수 (--ui-*)
+   2. @theme        → 값이 고정된 브랜드 팔레트 (bg-green-700 등 유틸리티 생성)
+   3. @theme inline → --ui-* 를 유틸리티로 노출 (bg-surface, text-ink, bg-up …)
+                      inline 이라 런타임에 현재 테마 값으로 해석된다.
+
+   규칙
+   - 토큰 이름이 용도다. bg-accent(면) / text-accent-ink(글자)를 구분해서 쓴다.
+     앰버 #C8892E 는 베이지 위 2.80:1 로 본문 대비 미달 → 글자엔 accent-ink.
+   - 딥그린 면 위에서는 text-accent-on-dark (5.7:1) 를 쓴다.
+   - 가격 신호는 색만으로 전달하지 않는다. ▲▼ 화살표 + 텍스트 필수.
+   - 차트 시리즈 순서 고정(색각이상 안전). 지도·산점도는 series-1~3 만.
+   ============================================================ */
+
+/* ---------- 1. 역할 토큰 (라이트) ---------- */
+:root {
+  /* 페이지 배경 — aiwork.framer.website/about 참고 (중성 라이트 그레이) */
+  --ui-bg: #f5f5f5;
+  --ui-surface: #ffffff;
+  --ui-surface-2: #f5efe3;
+  --ui-surface-3: #ebe3d2;
+  --ui-line: #e4dbc9;
+  --ui-line-strong: #d2c6ae;
+  /* 배경 점선 그리드 — aiwork.framer.website 참고. --ui-line(-strong) 과 같은
+     색을 그대로 재사용해 새 색을 늘리지 않는다. 데이터 URI라 var() 를 못 써서
+     테마별로 값 자체를 다시 정의한다. */
+  --ui-grid-fine: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M32 0H0V32' fill='none' stroke='%23e4dbc9' stroke-width='1' stroke-dasharray='1 5'/%3E%3C/svg%3E");
+  --ui-grid-coarse: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cpath d='M128 0H0V128' fill='none' stroke='%23d2c6ae' stroke-width='1' stroke-dasharray='2 6'/%3E%3C/svg%3E");
+
+  --ui-ink: #16211c;
+  --ui-ink-2: #5a6560;
+  --ui-ink-3: #6e7873;
+  --ui-ink-decor: #8a938e;
+
+  --ui-brand: #1e4d3c;
+  --ui-brand-hover: #173d30;
+  --ui-brand-active: #102a21;
+  --ui-brand-soft: #ddf3e6;
+
+  --ui-accent: #c8892e;
+  --ui-accent-ink: #8f5f14;
+
+  /* 로고 심볼 전용 — 잎 2장의 투톤 그린 + 잎맥 디테일선 */
+  --ui-leaf-1: #35b183;
+  --ui-leaf-2: #12a05a;
+  --ui-leaf-vein: #f7f4ea;
+
+  /* 가격 신호 4색 — 면(기본) / 글자(-ink) / 배경(-soft) */
+  --ui-up: #be3b2e;
+  --ui-up-ink: #a8321f;
+  --ui-up-soft: #faeae7;
+  --ui-down: #2c6ea8;
+  --ui-down-ink: #235c8f;
+  --ui-down-soft: #e8f0f7;
+  --ui-stable: #1e4d3c;
+  --ui-stable-ink: #1e4d3c;
+  --ui-stable-soft: #ddf3e6;
+  --ui-caution: #c8892e;
+  --ui-caution-ink: #8f5f14;
+  --ui-caution-soft: #fbf1df;
+
+  /* 예측 정확도 "보통" — 신뢰도 높음(그린)과 낮음(앰버) 사이의 올리브.
+     정확도 등급은 3단계라 그린 → 올리브 → 앰버로 한 방향으로 읽히게 둔다. */
+  --ui-tier-mid: #6f9134;
+  --ui-tier-mid-ink: #55731c;
+  --ui-tier-mid-soft: #eff4e1;
+
+  /* 차트 — 슬롯 순서 고정 */
+  --ui-series-1: #0f8a55;
+  --ui-series-2: #2a78d6;
+  --ui-series-3: #d95a8e;
+  --ui-series-4: #bd7d14;
+  --ui-series-5: #785cb8;
+  --ui-series-6: #d2653c;
+  --ui-map-border: #a99c80;
+
+  --ui-shadow-card: 0 1px 2px rgba(22, 33, 28, 0.05),
+    0 8px 24px -16px rgba(22, 33, 28, 0.18);
+  --ui-shadow-lift: 0 1px 2px rgba(22, 33, 28, 0.05),
+    0 14px 28px -18px rgba(30, 77, 60, 0.45);
+}
+
+/* ---------- 1-b. 역할 토큰 (다크) ---------- */
+/* 라이트 팔레트를 반전하지 않는다. 딥그린은 어두운 배경에서 1.86:1 로
+   사라지므로 다크에서는 #3FA97A 가 브랜드색을 대신한다. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --ui-bg: #161815;
+    --ui-surface: #1f221e;
+    --ui-surface-2: #282c27;
+    --ui-surface-3: #32362f;
+    --ui-line: #363a33;
+    --ui-line-strong: #474c43;
+    --ui-grid-fine: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M32 0H0V32' fill='none' stroke='%23363a33' stroke-width='1' stroke-dasharray='1 5'/%3E%3C/svg%3E");
+    --ui-grid-coarse: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cpath d='M128 0H0V128' fill='none' stroke='%23474c43' stroke-width='1' stroke-dasharray='2 6'/%3E%3C/svg%3E");
+
+    --ui-ink: #f2efe6;
+    --ui-ink-2: #b9beb4;
+    --ui-ink-3: #8a9187;
+    --ui-ink-decor: #6e756c;
+
+    --ui-brand: #3fa97a;
+    --ui-brand-hover: #4fb489;
+    --ui-brand-active: #5fbe93;
+    --ui-brand-soft: #1c3a2c;
+
+    --ui-accent: #d9a544;
+    --ui-accent-ink: #e8c078;
+
+    --ui-leaf-1: #3fa97c;
+    --ui-leaf-2: #6fc49b;
+    --ui-leaf-vein: #1b4b3a;
+
+    --ui-up-ink: #e8877a;
+    --ui-up-soft: #3a2420;
+    --ui-down-ink: #7fb4e2;
+    --ui-down-soft: #1f2b38;
+    --ui-stable: #3fa97a;
+    --ui-stable-ink: #5fbe93;
+    --ui-stable-soft: #1c3a2c;
+    --ui-caution-ink: #e8c078;
+    --ui-caution-soft: #38301d;
+
+    --ui-tier-mid: #93b84f;
+    --ui-tier-mid-ink: #b3d16f;
+    --ui-tier-mid-soft: #2b331f;
+
+    --ui-series-1: #2aa36e;
+    --ui-series-2: #4a90e2;
+    --ui-series-3: #c4569c;
+    --ui-series-4: #b8802a;
+    --ui-series-5: #8b72c9;
+    --ui-series-6: #d06b3e;
+    --ui-map-border: #4f544a;
+
+    --ui-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4),
+      0 8px 24px -16px rgba(0, 0, 0, 0.7);
+    --ui-shadow-lift: 0 1px 2px rgba(0, 0, 0, 0.4),
+      0 14px 28px -18px rgba(0, 0, 0, 0.8);
+  }
+}
+
+:root[data-theme='dark'] {
+  --ui-bg: #161815;
+  --ui-surface: #1f221e;
+  --ui-surface-2: #282c27;
+  --ui-surface-3: #32362f;
+  --ui-line: #363a33;
+  --ui-line-strong: #474c43;
+  --ui-grid-fine: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M32 0H0V32' fill='none' stroke='%23363a33' stroke-width='1' stroke-dasharray='1 5'/%3E%3C/svg%3E");
+  --ui-grid-coarse: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cpath d='M128 0H0V128' fill='none' stroke='%23474c43' stroke-width='1' stroke-dasharray='2 6'/%3E%3C/svg%3E");
+
+  --ui-ink: #f2efe6;
+  --ui-ink-2: #b9beb4;
+  --ui-ink-3: #8a9187;
+  --ui-ink-decor: #6e756c;
+
+  --ui-brand: #3fa97a;
+  --ui-brand-hover: #4fb489;
+  --ui-brand-active: #5fbe93;
+  --ui-brand-soft: #1c3a2c;
+
+  --ui-accent: #d9a544;
+  --ui-accent-ink: #e8c078;
+
+  --ui-leaf-1: #3fa97c;
+  --ui-leaf-2: #6fc49b;
+  --ui-leaf-vein: #1b4b3a;
+
+  --ui-up-ink: #e8877a;
+  --ui-up-soft: #3a2420;
+  --ui-down-ink: #7fb4e2;
+  --ui-down-soft: #1f2b38;
+  --ui-stable: #3fa97a;
+  --ui-stable-ink: #5fbe93;
+  --ui-stable-soft: #1c3a2c;
+  --ui-caution-ink: #e8c078;
+  --ui-caution-soft: #38301d;
+
+  --ui-tier-mid: #93b84f;
+  --ui-tier-mid-ink: #b3d16f;
+  --ui-tier-mid-soft: #2b331f;
+
+  --ui-series-1: #2aa36e;
+  --ui-series-2: #4a90e2;
+  --ui-series-3: #c4569c;
+  --ui-series-4: #b8802a;
+  --ui-series-5: #8b72c9;
+  --ui-series-6: #d06b3e;
+  --ui-map-border: #4f544a;
+
+  --ui-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4),
+    0 8px 24px -16px rgba(0, 0, 0, 0.7);
+  --ui-shadow-lift: 0 1px 2px rgba(0, 0, 0, 0.4),
+    0 14px 28px -18px rgba(0, 0, 0, 0.8);
+}
+
+/* ---------- 2. 고정 브랜드 팔레트 ---------- */
+@theme {
+  --font-sans: 'IBM Plex Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  /* Gmarket Sans 는 G마켓이 "제목용"으로 지정한 서체라 헤딩류에만 쓴다 */
+  --font-display: 'Gmarket Sans', 'Gothic A1', 'Malgun Gothic', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Green — 브랜드 축 (700 이 Primary, 500 은 차트용) */
+  --color-green-50: #f1f8f4;
+  --color-green-100: #ddf3e6;
+  --color-green-200: #aedcc2;
+  --color-green-300: #76c199;
+  --color-green-400: #37a272;
+  --color-green-500: #0f8a55;
+  --color-green-600: #04734b;
+  --color-green-700: #1e4d3c;
+  --color-green-800: #173d30;
+  --color-green-900: #102a21;
+
+  /* Beige — 바탕 축 */
+  --color-beige-0: #ffffff;
+  --color-beige-50: #fbf8f1;
+  --color-beige-100: #f5efe3;
+  --color-beige-200: #ebe3d2;
+  --color-beige-300: #ddd2bb;
+  --color-beige-400: #c9bb9e;
+
+  /* Amber — 수확 앰버 */
+  --color-amber-100: #fbf1df;
+  --color-amber-500: #c8892e;
+  --color-amber-700: #8f5f14;
+
+  /* 딥그린 면 위에 올리는 색 (라이트/다크 공통) */
+  --color-on-dark: #f5efe3;
+  --color-on-dark-2: #ddf3e6;
+  --color-on-dark-3: rgba(221, 243, 230, 0.62);
+  --color-accent-on-dark: #e8c078;
+  --color-hairline: rgba(245, 239, 227, 0.16);
+
+  /* LISA 공간 군집 (고정) */
+  --color-lisa-hh: #a8321f;
+  --color-lisa-hl: #de9075;
+  --color-lisa-ns: #e8e2d6;
+  --color-lisa-lh: #6ea4e0;
+  --color-lisa-ll: #235c8f;
+
+  /* 소셜 로그인 */
+  --color-kakao: #fee500;
+  --color-kakao-ink: rgb(0 0 0 / 0.85);
+  --color-google-ink: #1f1f1f;
+  --color-google-line: #747775;
+
+  --shadow-hero: 0 18px 40px -28px rgba(16, 42, 33, 0.7);
+}
+
+/* ---------- 3. 역할 토큰 → 유틸리티 ---------- */
+@theme inline {
+  --color-bg: var(--ui-bg);
+  --color-surface: var(--ui-surface);
+  --color-surface-2: var(--ui-surface-2);
+  --color-surface-3: var(--ui-surface-3);
+  --color-line: var(--ui-line);
+  --color-line-strong: var(--ui-line-strong);
+
+  --color-ink: var(--ui-ink);
+  --color-ink-2: var(--ui-ink-2);
+  --color-ink-3: var(--ui-ink-3);
+  --color-ink-decor: var(--ui-ink-decor);
+
+  --color-brand: var(--ui-brand);
+  --color-brand-hover: var(--ui-brand-hover);
+  --color-brand-active: var(--ui-brand-active);
+  --color-brand-soft: var(--ui-brand-soft);
+
+  --color-accent: var(--ui-accent);
+  --color-accent-ink: var(--ui-accent-ink);
+
+  --color-up: var(--ui-up);
+  --color-up-ink: var(--ui-up-ink);
+  --color-up-soft: var(--ui-up-soft);
+  --color-down: var(--ui-down);
+  --color-down-ink: var(--ui-down-ink);
+  --color-down-soft: var(--ui-down-soft);
+  --color-stable: var(--ui-stable);
+  --color-stable-ink: var(--ui-stable-ink);
+  --color-stable-soft: var(--ui-stable-soft);
+  --color-caution: var(--ui-caution);
+  --color-caution-ink: var(--ui-caution-ink);
+  --color-caution-soft: var(--ui-caution-soft);
+
+  --color-tier-mid: var(--ui-tier-mid);
+  --color-tier-mid-ink: var(--ui-tier-mid-ink);
+  --color-tier-mid-soft: var(--ui-tier-mid-soft);
+
+  --color-series-1: var(--ui-series-1);
+  --color-series-2: var(--ui-series-2);
+  --color-series-3: var(--ui-series-3);
+  --color-series-4: var(--ui-series-4);
+  --color-series-5: var(--ui-series-5);
+  --color-series-6: var(--ui-series-6);
+  --color-map-border: var(--ui-map-border);
+
+  --shadow-card: var(--ui-shadow-card);
+  --shadow-lift: var(--ui-shadow-lift);
+}
+
+/* ---------- base ---------- */
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  /* 콘텐츠 길이에 따라 세로 스크롤바가 생겼다 사라졌다 하면 뷰포트 폭이
+     바뀌어 fixed 로 중앙 정렬된 헤더(Header.tsx)가 좌우로 밀린다.
+     스크롤바 유무와 무관하게 항상 같은 폭을 확보해 이를 막는다. */
+  html {
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    position: relative;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  /* 배경 점선 그리드 — 콘텐츠 뒤(z-index: -1), 뷰포트에 고정.
+     실제 콘텐츠와 겹치지 않는 여백에서만 은은하게 보인다.
+     페이지 이동마다 스크롤이 맨 위로 즉시 점프하는데(ScrollToTop), 이 fixed
+     레이어를 크롬이 다시 합성(compositing)하면서 한 프레임 검게 비칠 때가 있다.
+     자체 배경색과 별도 GPU 레이어 승격(translateZ)을 줘서 그 사이 프레임에도
+     검은 화면 대신 원래 배경색이 보이게 막는다. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-color: var(--color-bg);
+    background-image: var(--ui-grid-fine), var(--ui-grid-coarse);
+    background-size:
+      32px 32px,
+      128px 128px;
+    transform: translateZ(0);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    @apply bg-brand-soft;
+  }
+}
+
+/* ---------- 재사용 유틸리티 ---------- */
+@utility ribbon {
+  /* 딥그린 → 수확 앰버 브랜드 리본 (헤더·로그인 상단 3px 띠) */
+  background: linear-gradient(
+    90deg,
+    var(--color-green-700) 0%,
+    var(--color-green-500) 46%,
+    var(--color-amber-500) 100%
+  );
+}
+
+@utility amber-glow {
+  /* 딥그린 면에 온기를 주는 수확 앰버 글로우 */
+  background: radial-gradient(
+    circle,
+    rgba(200, 137, 46, 0.38),
+    transparent 68%
+  );
+}
+
+@utility tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 헤더 알림 종을 흔드는 호버 모션 — 종의 고리(위쪽)를 축으로 좌우로 감쇠 진동 */
+@keyframes bell-swing {
+  0% {
+    rotate: 0deg;
+  }
+  15% {
+    rotate: 12deg;
+  }
+  30% {
+    rotate: -10deg;
+  }
+  45% {
+    rotate: 7deg;
+  }
+  60% {
+    rotate: -5deg;
+  }
+  75% {
+    rotate: 3deg;
+  }
+  100% {
+    rotate: 0deg;
+  }
+}
+
+@utility bell-swing {
+  /* 매달린 종처럼 보이도록 회전축을 고리 쪽으로 올린다 */
+  transform-origin: 50% 15%;
+  animation: bell-swing 720ms ease-in-out;
+}
+
+/* 모션을 줄이도록 설정한 사용자에겐 흔들지 않는다.
+   실제로 붙는 클래스는 group-hover:bell-swing 이라 `.bell-swing` 로는
+   안 잡힌다. 변형(variant)까지 함께 걸리도록 부분 일치로 쓴다. */
+@media (prefers-reduced-motion: reduce) {
+  [class*='bell-swing'] {
+    animation: none !important;
+  }
+}
+
+/* 로테이팅 텍스트(홈 히어로의 농산물 배지) — 글자가 아래에서 굴러 올라오고
+   위로 빠져나간다. framer-motion 의 spring(damping 30 / stiffness 400) 느낌을
+   내려고 살짝 넘겼다 돌아오는 베지어를 쓴다.
+
+   fill-mode 를 고른 이유 (여기서 한 번 삐끗하면 배지가 안 보인다)
+    - 들어오는 글자: backwards. 자기 차례(stagger delay) 전까지만 시작 프레임을
+      붙잡고, 끝난 뒤에는 기본 스타일 = 보이는 상태로 돌아간다. both 로 두면
+      "애니메이션이 붙잡고 있는 상태"가 제자리가 되어버려서, 나중에 스타일이
+      다시 계산되는 상황에서 투명한 채로 남을 여지가 생긴다.
+    - 나가는 글자: forwards. 끝 프레임(투명)을 유지해야 지워지기 전까지 안 보인다. */
+@keyframes rotating-text-in {
+  from {
+    translate: 0 100%;
+    opacity: 0;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+
+@keyframes rotating-text-out {
+  from {
+    translate: 0 0;
+    opacity: 1;
+  }
+  to {
+    translate: 0 -120%;
+    opacity: 0;
+  }
+}
+
+@utility rotating-text-in {
+  animation: rotating-text-in 420ms cubic-bezier(0.22, 1.32, 0.36, 1) backwards;
+}
+
+@utility rotating-text-out {
+  animation: rotating-text-out 320ms cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+/* 모션을 줄이도록 설정한 사용자에겐 굴리지 않고 글자만 바뀌게 한다.
+   애니메이션을 끄면 들어오는 글자는 기본 스타일(보이는 상태)로 남아 문제없지만,
+   나가는 글자는 제자리에 그대로 남아 새 글자와 겹치므로 투명 처리까지 해준다.
+   실제로 붙는 클래스에 변형이 섞일 수 있어 부분 일치로 쓴다. */
+@media (prefers-reduced-motion: reduce) {
+  [class*='rotating-text-in'] {
+    animation: none !important;
+  }
+
+  [class*='rotating-text-out'] {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}
+
+/* 좋아요 하트를 눌러 "켜지는" 순간의 터짐 효과 — 하트 색(currentColor)을 그대로 쓴다.
+   끄는(취소) 순간에는 아무것도 하지 않는다. 축하할 일이 아니라 되돌리는 동작이라서다. */
+@keyframes heart-burst-ring {
+  from {
+    scale: 0.35;
+    opacity: 0.75;
+  }
+  to {
+    scale: 1.9;
+    opacity: 0;
+  }
+}
+
+@keyframes heart-burst-spark {
+  /* 각도(--spark-angle)는 유지한 채 바깥으로 튀어나가며 작아진다.
+     회전 → 이동 순서라야 각 조각이 제 방향으로 날아간다. */
+  from {
+    transform: rotate(var(--spark-angle)) translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: rotate(var(--spark-angle)) translateY(calc(var(--spark-distance) * -1))
+      scale(0.2);
+    opacity: 0;
+  }
+}
+
+@keyframes heart-pop {
+  0% {
+    scale: 1;
+  }
+  35% {
+    scale: 1.32;
+  }
+  100% {
+    scale: 1;
+  }
+}
+
+@utility heart-burst-ring {
+  animation: heart-burst-ring 460ms cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+
+@utility heart-burst-spark {
+  animation: heart-burst-spark 460ms cubic-bezier(0.2, 0.75, 0.35, 1) forwards;
+}
+
+@utility heart-pop {
+  animation: heart-pop 420ms cubic-bezier(0.22, 1.3, 0.36, 1);
+}
+
+/* 모션을 줄이도록 설정한 사용자에겐 터뜨리지 않는다. 하트가 채워지는 것만으로도
+   "눌렸다"는 것은 전달된다. */
+@media (prefers-reduced-motion: reduce) {
+  [class*='heart-burst'],
+  [class*='heart-pop'] {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+
+  [class*='heart-pop'] {
+    opacity: 1 !important;
+  }
+}
+
+/* ---------- Lenis 스무스 스크롤 (권장 CSS) ---------- */
+/* SmoothScroll.tsx 가 <html> 에 lenis 관련 클래스를 붙인다.
+   scroll-behavior: smooth 와 JS 스크롤이 충돌하지 않도록 auto 로 고정. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}

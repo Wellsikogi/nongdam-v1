@@ -1,0 +1,4 @@
+# Spark 기본 DataFrame API만 사용.
+# Pandas UDF 또는 Pandas API on Spark 사용 시에만 아래 주석 해제.
+# pandas==2.3.3
+# pyarrow==18.1.0

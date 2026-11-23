@@ -1,0 +1,5 @@
+item_code,item_name,is_active,price_item_cd,auction_lclsf_cd,auction_mclsf_cd
+CABBAGE,배추,true,211,10,01
+ONION,양파,true,245,12,01
+APPLE,사과,true,411,06,01
+STRAWBERRY,딸기,true,226,08,04

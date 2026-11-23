@@ -1,0 +1,3 @@
+source,price_item_cd,price_variety_cd,price_variety_name,item_code,canonical_variety_code,canonical_variety_name,mapping_mode,exclusion_reason
+retail,245,02,햇양파,ONION,ONION_FRESH_UNRESOLVED,햇양파,unresolved_gold_excluded,unclear_scope_and_no_exact_auction_crosswalk
+wholesale,245,02,햇양파,ONION,ONION_FRESH_UNRESOLVED,햇양파,unresolved_gold_excluded,unclear_scope_and_no_exact_auction_crosswalk

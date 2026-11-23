@@ -1,0 +1,37 @@
+collection_code,policy_mode,default_target_item_code,included_small_class_codes,excluded_small_class_codes,processed_small_class_codes,code_target_overrides,source_observed_include_codes,policy_note
+SOYBEAN,include_only,SOYBEAN,18,,,,,백태(흰 콩)만 사용
+SESAME,include_only,SESAME,03,,,,,흰깨만 사용
+RED_BEAN,include_only,RED_BEAN,06,,,,,붉은팥만 사용
+PEANUT,all_domestic_fresh,PEANUT,,04,,,,국산 땅콩류를 사용하고 땅콩순은 제외
+MUNG_BEAN,all_domestic_fresh,MUNG_BEAN,,,,,,국산 녹두 품종 사용
+GARLIC,include_only,GARLIC,22;23;32;33;42;43,,,,,남도·대서 햇마늘·저장형·깐마늘만 사용
+SWEET_POTATO,include_only,SWEET_POTATO,01,,,,,밤고구마만 사용
+KING_OYSTER_MUSHROOM,all_domestic_fresh,KING_OYSTER_MUSHROOM,,,,,,국산 새송이버섯 품종 사용
+CABBAGE,all_domestic_fresh,CABBAGE,,10,09;11,,,일반 배추 생상품을 사용하고 뿌리·우거지·절임배추 제외
+CABBAGE_YOUNG,include_only,CABBAGE,01;03,,,,,얼갈이배추와 알배기만 배추로 통합
+GINGER,all_domestic_fresh,GINGER,,11,02;03,,,국산 생강을 사용하고 깐·갈은 생강 및 소두구 제외
+CHERRY_TOMATO,include_only,CHERRY_TOMATO,03,,,,,대추방울만 사용
+WATER_PARSLEY,all_domestic_fresh,WATER_PARSLEY,,,,,,국산 미나리 품종 사용
+POTATO,include_only,POTATO,01,,,,,수미만 사용
+WATERMELON,all_domestic_fresh,WATERMELON,,,,,,국산 수박 품종 사용
+APPLE,include_only,APPLE,03;04;17,,,,,후지·아오리·홍로만 사용
+PERILLA_LEAF,include_only,PERILLA_LEAF,01,,,,,일반 깻잎만 사용
+ONION,all_domestic_fresh,ONION,,09,04;10,,00,국산 양파 품종을 사용하고 샬롯·깐양파·건양파 제외
+BROCCOLI,all_domestic_fresh,BROCCOLI,,,,,,국산 브로콜리 품종 사용
+OYSTER_MUSHROOM,include_only,OYSTER_MUSHROOM,01;04,,,,,느타리와 애느타리만 사용
+PEAR,include_only,PEAR,01;21,,,,,신고와 원황만 사용
+MELON,all_domestic_fresh,MELON,,,,,,국산 멜론 품종 사용
+ENOKI_MUSHROOM,all_domestic_fresh,ENOKI_MUSHROOM,,,,,,국산 팽이버섯 품종 사용
+PAPRIKA,all_domestic_fresh,PAPRIKA,,,,,,국산 파프리카 품종 사용
+CUCUMBER,include_only,CUCUMBER,02;13;14;15;20;21;23;28;41;42;43;44;45;55;59;60,,,,,백다다기 계통만 사용
+PUMPKIN,include_only,,,,,01:AEHOBAK;17:AEHOBAK;18:AEHOBAK;19:AEHOBAK;22:AEHOBAK;23:AEHOBAK;24:AEHOBAK;25:AEHOBAK;26:AEHOBAK;02:ZUCCHINI;49:ZUCCHINI,,애호박과 쥬키니를 소분류 코드로 분리하고 단호박 제외
+SPINACH,all_domestic_fresh,SPINACH,,,,,,국산 시금치 품종 사용
+GREEN_ONION,include_only,GREEN_ONION,01;04;05;06;07,,,,,대파와 대파 품종만 사용하고 깐대파·중파 제외
+SCALLION,include_only,SCALLION,01;03,,,,,일반·산물 쪽파를 사용하고 깐쪽파 제외
+CABBAGE_ROUND,all_domestic_fresh,CABBAGE_ROUND,,,,,,국산 양배추 품종 사용
+GREEN_PEPPER,include_only,GREEN_PEPPER,05,,,,,청피망만 사용
+TOMATO,all_domestic_fresh,TOMATO,,,,,,방울토마토 분류와 분리된 일반 토마토 품종 사용
+RADISH,include_only,RADISH,01;03;04;12,,,,,봄·고랭지·가을·월동무만 사용
+LETTUCE,include_only,LETTUCE,01;02,,,,,청상추와 적상추만 사용
+CARROT,all_domestic_fresh,CARROT,,02;03,,,,국산 무세척 당근을 사용하고 세척·꼬마당근 제외
+STRAWBERRY,include_only,STRAWBERRY,13,,,,,설향만 사용하며 계절형으로 운영

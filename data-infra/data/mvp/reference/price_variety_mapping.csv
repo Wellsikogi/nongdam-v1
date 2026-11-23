@@ -1,0 +1,19 @@
+source,price_item_cd,price_variety_cd,price_variety_name,item_code,canonical_variety_code,canonical_variety_name,auction_lclsf_cd,auction_mclsf_cd,auction_sclsf_cd,mapping_mode
+retail,211,02,여름(고랭지),CABBAGE,CABBAGE_HIGHLAND,고랭지배추,10,01,05,exact_variety
+wholesale,211,02,여름(고랭지),CABBAGE,CABBAGE_HIGHLAND,고랭지배추,10,01,05,exact_variety
+retail,211,01,봄,CABBAGE,CABBAGE_SPRING,봄배추,10,01,01,exact_variety
+wholesale,211,01,봄,CABBAGE,CABBAGE_SPRING,봄배추,10,01,01,exact_variety
+retail,211,03,가을,CABBAGE,CABBAGE_AUTUMN,김장(가을)배추,10,01,03,exact_variety
+wholesale,211,03,가을,CABBAGE,CABBAGE_AUTUMN,김장(가을)배추,10,01,03,exact_variety
+retail,211,06,월동,CABBAGE,CABBAGE_WINTER,월동배추,10,01,04,exact_variety
+wholesale,211,06,월동,CABBAGE,CABBAGE_WINTER,월동배추,10,01,04,exact_variety
+retail,245,00,양파,ONION,ONION_ITEM_LEVEL,양파 품목가격,12,01,,item_level
+wholesale,245,00,양파,ONION,ONION_ITEM_LEVEL,양파 품목가격,12,01,,item_level
+retail,411,05,후지,APPLE,APPLE_FUJI,후지,06,01,03,exact_variety
+wholesale,411,05,후지,APPLE,APPLE_FUJI,후지,06,01,03,exact_variety
+retail,411,06,쓰가루(아오리),APPLE,APPLE_AORI,아오리,06,01,04,exact_variety
+retail,411,07,홍로,APPLE,APPLE_HONGRO,홍로,06,01,17,exact_variety
+wholesale,411,06,쓰가루(아오리),APPLE,APPLE_AORI,아오리,06,01,04,exact_variety
+wholesale,411,07,홍로,APPLE,APPLE_HONGRO,홍로,06,01,17,exact_variety
+retail,226,00,설향,STRAWBERRY,STRAWBERRY_SEOLHYANG,설향,08,04,13,exact_variety
+wholesale,226,00,설향,STRAWBERRY,STRAWBERRY_SEOLHYANG,설향,08,04,13,exact_variety

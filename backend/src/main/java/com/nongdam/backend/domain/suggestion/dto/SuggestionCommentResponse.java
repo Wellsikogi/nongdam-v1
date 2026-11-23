@@ -1,0 +1,3 @@
+package com.nongdam.backend.domain.suggestion.dto;
+import com.nongdam.backend.domain.suggestion.entity.SuggestionComment; import lombok.*; import java.time.LocalDateTime;
+@Getter @Builder public class SuggestionCommentResponse{private String id,postId,authorId,authorNickname,authorType,content; private LocalDateTime createdAt; public static SuggestionCommentResponse from(SuggestionComment c){return builder().id(""+c.getId()).postId(""+c.getSuggestion().getId()).authorId(""+c.getMember().getId()).authorNickname(c.getMember().getNickname()).authorType(c.getAuthorType().name().toLowerCase()).content(c.getContent()).createdAt(c.getCreatedAt()).build();}}

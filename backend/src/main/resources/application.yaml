@@ -1,0 +1,99 @@
+spring:
+  application:
+    name: backend
+
+  servlet:
+    multipart:
+      enabled: true
+      # 파일 하나당 5MB (프로필 사진 · 게시글 첨부 공통)
+      max-file-size: 5MB
+      # 게시글에 이미지를 여러 장 첨부하므로 요청 전체는 20MB 까지 허용한다.
+      # GlobalExceptionHandler 의 안내 문구와 반드시 같은 값을 유지할 것.
+      max-request-size: 20MB
+
+  # ── Flyway Database Migration ──
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    baseline-version: 1
+    baseline-description: "Initial Schema"
+    locations: classpath:db/migration
+
+  # ── DataSource (PostgreSQL) ──
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://127.0.0.1:5433/nongdam_db}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  # ── JPA / Hibernate ──
+  jpa:
+    hibernate:
+      # Flyway가 스키마를 관리하므로 Hibernate는 검증(validate)만 수행
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+
+  # ── Mail / SMTP (Google) ──
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
+
+# ── 데이터 파이프라인 서비스 계정 ──
+# 데이터 서버(Airflow/AI)가 /api/v1/internal/** 을 호출할 때 쓰는 고정 키.
+# 비워두면 해당 경로는 관리자 JWT 로만 호출된다(로컬·테스트 기본값).
+#   생성: openssl rand -hex 32
+internal:
+  api-key: ${INTERNAL_API_KEY:}
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration-ms: 86400000  # 24시간
+
+oauth2:
+  frontend-redirect-url: ${FRONTEND_REDIRECT_URL:http://localhost:5173/oauth/callback}
+  frontend-login-url: ${FRONTEND_LOGIN_URL:http://localhost:5173/login}
+  kakao:
+    client-id: ${KAKAO_CLIENT_ID:YOUR_KAKAO_CLIENT_ID}
+    client-secret: ${KAKAO_CLIENT_SECRET}
+    redirect-uri: ${KAKAO_REDIRECT_URI:http://localhost:8080/api/auth/oauth2/callback/kakao}
+  google:
+    client-id: ${GOOGLE_CLIENT_ID:YOUR_GOOGLE_CLIENT_ID}
+    client-secret: ${GOOGLE_CLIENT_SECRET}
+    redirect-uri: ${GOOGLE_REDIRECT_URI:http://localhost:8080/api/auth/oauth2/callback/google}
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:5173}
+
+# 신고 접수 후 블라인드 임계값. 기본값 1은 신고 즉시 블라인드 정책이다.
+report:
+  blind-threshold: ${REPORT_BLIND_THRESHOLD:1}
+
+# ── CORS ──
+cors:
+  allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000,http://service.example.invalid}
+
+server:
+  port: 8080
+
+# ── 업로드 파일 저장소 (프로필 사진 · 게시글 첨부 공통) ──
+# 설정키가 app.upload.dir 과 file.storage-dir 로 갈려 있었는데 file.* 하나로 통일했다.
+# 운영 compose 가 넘기는 UPLOAD_DIR 도 계속 받도록 폴백을 남겨둔다.
+file:
+  storage-dir: ${FILE_STORAGE_DIR:${UPLOAD_DIR:./uploads}}
+  public-path: ${FILE_PUBLIC_PATH:/uploads}

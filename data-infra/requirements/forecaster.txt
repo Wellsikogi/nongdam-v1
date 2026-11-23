@@ -1,0 +1,13 @@
+# CatBoost 가격 예측기(catboost_price_forecaster)를 Airflow task 안에서
+# 직접 실행하기 위한 의존성.
+#
+# 버전은 catboost_price_forecaster/requirements.txt 와 맞춘다. 학습 때와
+# 추론 때의 catboost 버전이 다르면 모델 로드가 조용히 실패할 수 있다.
+#
+# pyarrow 는 예측기가 아니라 번들 빌더가 쓴다. Gold 의 날씨·출하량이
+# Parquet 이라 pandas 로 읽으려면 필요하다.
+catboost==1.2.8
+numpy==2.2.6
+pandas==2.3.2
+scikit-learn==1.7.2
+pyarrow>=18

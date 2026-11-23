@@ -1,0 +1,98 @@
+﻿station_id,station_name,longitude,latitude,law_id,station_address,region_code,region_name,mapping_status,mapping_rule,mapping_version
+90,속초,128.56473000,38.25085000,5182033035,강원특별자치도 고성군 토성면 봉포리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+93,북춘천,127.75443000,37.94738000,5111025024,강원특별자치도 춘천시 신북읍 산천리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+95,철원,127.30420000,38.14787000,5178025624,강원특별자치도 철원군 갈말읍 군탄리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+98,동두천,127.06070000,37.90188000,4125010300,경기도 동두천시 생연동,8,경기,MAPPED,law_prefix:41,mvp_asos_station_region_v1
+99,파주,126.76648000,37.88589000,4148025025,경기도 파주시 문산읍 운천리,8,경기,MAPPED,law_prefix:41,mvp_asos_station_region_v1
+100,대관령,128.71834000,37.67713000,5176038024,강원특별자치도 평창군 대관령면 횡계리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+101,춘천,127.73570000,37.90262000,5111011800,강원특별자치도 춘천시 우두동,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+102,백령도,124.71237000,37.97396000,2872033021,인천광역시 옹진군 백령면 진촌리,4,인천,MAPPED,law_prefix:28,mvp_asos_station_region_v1
+104,북강릉,128.85535000,37.80456000,5115036027,강원특별자치도 강릉시 사천면 방동리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+105,강릉,128.89099000,37.75147000,5115010700,강원특별자치도 강릉시 용강동,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+106,동해,129.12433000,37.50709000,5117010400,강원특별자치도 동해시 용정동,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+108,서울,126.96580000,37.57142000,1111017800,서울특별시 종로구 송월동,1,서울,MAPPED,law_prefix:11,mvp_asos_station_region_v1
+112,인천,126.62490000,37.47772000,2812514400,인천광역시 제물포구 전동,4,인천,MAPPED,law_prefix:28,mvp_asos_station_region_v1
+114,원주,127.94659000,37.33749000,5113010600,강원특별자치도 원주시 명륜동,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+115,울릉도,130.89863000,37.48129000,4794025024,경상북도 울릉군 울릉읍 도동리,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+119,수원,126.98300000,37.25746000,4111312800,경기도 수원시권선구 고색동,8,경기,MAPPED,law_prefix:41,mvp_asos_station_region_v1
+121,영월,128.45743000,37.18126000,5175025022,강원특별자치도 영월군 영월읍 하송리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+127,충주,127.95250000,36.97045000,4313012200,충청북도 충주시 안림동,10,충북,MAPPED,law_prefix:43,mvp_asos_station_region_v1
+129,서산,126.49390000,36.77658000,4421010600,충청남도 서산시 수석동,11,충남,MAPPED,law_prefix:44,mvp_asos_station_region_v1
+130,울진,129.41278000,36.99176000,4793025023,경상북도 울진군 울진읍 연지리,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+131,청주,127.44066000,36.63924000,4311311400,충청북도 청주시흥덕구 복대동,10,충북,MAPPED,law_prefix:43,mvp_asos_station_region_v1
+133,대전,127.37210000,36.37199000,3020012400,대전광역시 유성구 구성동,6,대전,MAPPED,law_prefix:30,mvp_asos_station_region_v1
+135,추풍령,127.99458000,36.22025000,4374033521,충청북도 영동군 추풍령면 관리,10,충북,MAPPED,law_prefix:43,mvp_asos_station_region_v1
+136,안동,128.70733000,36.57293000,4717012900,경상북도 안동시 운안동,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+137,상주,128.15741000,36.40837000,4725011000,경상북도 상주시 낙양동,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+138,포항,129.38002000,36.03201000,4711110400,경상북도 포항시남구 송도동,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+140,군산,126.76135000,36.00530000,5213010300,전북특별자치도 군산시 금동,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+143,대구,128.65296000,35.87797000,2714010300,대구광역시 동구 효목동,3,대구,MAPPED,law_prefix:27,mvp_asos_station_region_v1
+146,전주,127.11718000,35.84092000,5211310600,전북특별자치도 전주시 덕진구 덕진동2가,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+152,울산,129.33469000,35.58237000,3111011700,울산광역시 중구 약사동,7,울산,MAPPED,law_prefix:31,mvp_asos_station_region_v1
+155,창원,128.57282000,35.17019000,4812510100,경상남도 창원시 마산합포구 가포동,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+156,광주,126.89156000,35.17294000,1230010900,전남광주통합특별시 북구 운암동,5,광주,MAPPED,integrated_law_prefix:123,mvp_asos_station_region_v1
+159,부산,129.03203000,35.10468000,2611011600,부산광역시 중구 대청동1가,2,부산,MAPPED,law_prefix:26,mvp_asos_station_region_v1
+162,통영,128.43561000,34.84541000,4822010900,경상남도 통영시 정량동,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+165,목포,126.38151000,34.81732000,1211010300,전남광주통합특별시 목포시 연산동,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+168,여수,127.74063000,34.73929000,1213010500,전남광주통합특별시 여수시 고소동,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+169,흑산도,125.45105000,34.68719000,1287036022,전남광주통합특별시 신안군 흑산면 예리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+170,완도,126.70182000,34.39590000,1285031022,전남광주통합특별시 완도군 군외면 불목리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+172,고창,126.59900000,35.34824000,5279038025,전북특별자치도 고창군 대산면 매산리,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+174,순천,127.36940000,35.02040000,1215025025,전남광주통합특별시 순천시 승주읍 평중리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+177,홍성,126.68772000,36.65759000,4480025625,충청남도 홍성군 홍북읍 신경리,11,충남,MAPPED,law_prefix:44,mvp_asos_station_region_v1
+181,서청주,127.38458000,36.63994000,4311331035,충청북도 청주시흥덕구 강내면 학천리,10,충북,MAPPED,law_prefix:43,mvp_asos_station_region_v1
+184,제주,126.52969000,33.51411000,5011010700,제주특별자치도 제주시 건입동,16,제주,MAPPED,law_prefix:50,mvp_asos_station_region_v1
+185,고산,126.16283000,33.29382000,5011031023,제주특별자치도 제주시 한경면 고산리,16,제주,MAPPED,law_prefix:50,mvp_asos_station_region_v1
+188,성산,126.88020000,33.38677000,5013025927,제주특별자치도 서귀포시 성산읍 신산리,16,제주,MAPPED,law_prefix:50,mvp_asos_station_region_v1
+189,서귀포,126.56530000,33.24616000,5013010100,제주특별자치도 서귀포시 서귀동,16,제주,MAPPED,law_prefix:50,mvp_asos_station_region_v1
+192,진주,128.04004000,35.16378000,4817012600,경상남도 진주시 평거동,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+201,강화,126.44634000,37.70739000,2871032027,인천광역시 강화군 불은면 삼성리,4,인천,MAPPED,law_prefix:28,mvp_asos_station_region_v1
+202,양평,127.49446000,37.48863000,4183025021,경기도 양평군 양평읍 양근리,8,경기,MAPPED,law_prefix:41,mvp_asos_station_region_v1
+203,이천,127.48421000,37.26399000,4150025328,경기도 이천시 부발읍 신하리,8,경기,MAPPED,law_prefix:41,mvp_asos_station_region_v1
+211,인제,128.16811000,38.05991000,5181025022,강원특별자치도 인제군 인제읍 남북리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+212,홍천,127.88043000,37.68360000,5172025029,강원특별자치도 홍천군 홍천읍 연봉리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+216,태백,128.98929000,37.17038000,5119010100,강원특별자치도 태백시 황지동,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+217,정선군,128.67312000,37.38071000,5177025024,강원특별자치도 정선군 정선읍 애산리,9,강원,MAPPED,law_prefix:51,mvp_asos_station_region_v1
+221,제천,128.19433000,37.15928000,4315011200,충청북도 제천시 신월동,10,충북,MAPPED,law_prefix:43,mvp_asos_station_region_v1
+226,보은,127.73415000,36.48761000,4372025030,충청북도 보은군 보은읍 성주리,10,충북,MAPPED,law_prefix:43,mvp_asos_station_region_v1
+232,천안,127.29282000,36.76217000,4413136022,충청남도 천안시 동남구 병천면 병천리,11,충남,MAPPED,law_prefix:44,mvp_asos_station_region_v1
+235,보령,126.55744000,36.32724000,4418010900,충청남도 보령시 요암동,11,충남,MAPPED,law_prefix:44,mvp_asos_station_region_v1
+236,부여,126.92079000,36.27242000,4476025033,충청남도 부여군 부여읍 가탑리,11,충남,MAPPED,law_prefix:44,mvp_asos_station_region_v1
+238,금산,127.48175000,36.10563000,4471025025,충청남도 금산군 금산읍 아인리,11,충남,MAPPED,law_prefix:44,mvp_asos_station_region_v1
+239,세종,127.24438000,36.48522000,3611010800,세종특별자치시 새롬동,11,충남,MAPPED,law_prefix:36,mvp_asos_station_region_v1
+243,부안,126.71657000,35.72961000,5280033021,전북특별자치도 부안군 행안면 역리,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+244,임실,127.28556000,35.61203000,5275025022,전북특별자치도 임실군 임실읍 이도리,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+245,정읍,126.83904000,35.56333000,5218010800,전북특별자치도 정읍시 상평동,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+247,남원,127.39652000,35.42130000,5219011600,전북특별자치도 남원시 도통동,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+248,장수,127.52031000,35.65696000,5274025023,전북특별자치도 장수군 장수읍 선창리,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+251,고창군,126.69231000,35.42346000,5279025030,전북특별자치도 고창군 고창읍 덕산리,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+252,영광군,126.47784000,35.28366000,1283034030,전남광주통합특별시 영광군 군서면 만곡리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+253,김해시,128.89075000,35.22981000,4825010300,경상남도 김해시 부원동,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+254,순창군,127.12860000,35.37131000,5277025026,전북특별자치도 순창군 순창읍 교성리,12,전북,MAPPED,law_prefix:52,mvp_asos_station_region_v1
+255,북창원,128.67260000,35.22655000,4812311100,경상남도 창원시 성산구 내동,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+257,양산시,129.02009000,35.30737000,4833031027,경상남도 양산시 동면 금산리,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+258,보성군,127.21226000,34.76335000,1275038023,전남광주통합특별시 보성군 득량면 예당리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+259,강진군,126.78408000,34.64457000,1278031022,전남광주통합특별시 강진군 군동면 호계리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+260,장흥,126.91951000,34.68886000,1277025043,전남광주통합특별시 장흥군 장흥읍 축내리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+261,해남,126.56907000,34.55375000,1279025034,전남광주통합특별시 해남군 해남읍 남천리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+262,고흥,127.27572000,34.61826000,1274025029,전남광주통합특별시 고흥군 고흥읍 행정리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+263,의령군,128.28812000,35.32258000,4872025024,경상남도 의령군 의령읍 무전리,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+264,함양군,127.74538000,35.51138000,4887025022,경상남도 함양군 함양읍 용평리,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+266,광양시,127.69140000,34.94340000,1219010600,전남광주통합특별시 광양시 중동,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+268,진도군,126.25846000,34.47296000,1286025025,전남광주통합특별시 진도군 진도읍 남동리,13,전남,MAPPED,integrated_law_prefix:12,mvp_asos_station_region_v1
+271,봉화,128.91449000,36.94361000,4792034021,경상북도 봉화군 춘양면 의양리,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+272,영주,128.51687000,36.87183000,4721025021,경상북도 영주시 풍기읍 성내리,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+273,문경,128.14879000,36.62727000,4728010800,경상북도 문경시 유곡동,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+276,청송군,129.04005000,36.43510000,4775025000,경상북도 청송군 청송읍,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+277,영덕,129.40926000,36.53337000,4777036030,경상북도 영덕군 영해면 성내리,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+278,의성,128.68864000,36.35610000,4773025031,경상북도 의성군 의성읍 원당리,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+279,구미,128.32055000,36.13055000,4719010800,경상북도 구미시 남통동,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+281,영천,128.95140000,35.97742000,4723010200,경상북도 영천시 망정동,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+283,경주시,129.20123000,35.81747000,4713011300,경상북도 경주시 탑동,14,경북,MAPPED,law_prefix:47,mvp_asos_station_region_v1
+284,거창,127.90990000,35.66739000,4888025028,경상남도 거창군 거창읍 정장리,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+285,합천,128.16994000,35.56505000,4889025021,경상남도 합천군 합천읍 합천리,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+288,밀양,128.74412000,35.49147000,4827010200,경상남도 밀양시 내이동,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+289,산청,127.87910000,35.41300000,4886025023,경상남도 산청군 산청읍 지리,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+294,거제,128.60459000,34.88818000,4831010800,경상남도 거제시 장평동,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+295,남해,127.92641000,34.81662000,4884031021,경상남도 남해군 이동면 다정리,15,경남,MAPPED,law_prefix:48,mvp_asos_station_region_v1
+296,북부산,128.96024000,35.21778000,2644010100,부산광역시 강서구 대저1동,2,부산,MAPPED,law_prefix:26,mvp_asos_station_region_v1

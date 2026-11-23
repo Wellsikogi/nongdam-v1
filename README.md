@@ -1,93 +1,48 @@
-# 특화-pjt 코드 반출 검토용
+# 특화 농담 — 포트폴리오 반출 검토 후보 (승인 전)
 
+이 폴더는 2026-11-20 로컬 작업본에서 선별·정제한 소스 후보이다. 사무국 승인·팀 공동 공개 동의·제공 스켈레톤 대조는 미완료이며, 아직 GitLab/GitHub에 업로드하지 않았다. 기존 저장소의 최종 배포본이나 동작이 완전히 재현된 패키지라고 주장하지 않는다.
 
+원본 기준 커밋은 `7a82b361e3bf07579c018f177358a07f07989473`이고, 기존 미커밋 작업을 포함한 사본이다. 로컬 실습 자료 ai-special-skeleton·15th-ai2의 선별110파일/코드230단위를 대조했으나, 제공 원본 전체 범위와 공식 산정 기준이 미확정이라 20% 비율은 산정하지 않았다. 특화와 자율은 연속 개발 프로젝트이며 공통 코드를 각각 독립 창작한 것으로 설명하지 않는다.
 
-## Getting started
+## 포함한 구현
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+- `data-infra/`: 수집기·데이터 처리 함수·Spark 잡·Airflow DAG·검증/게시 도구 및 테스트. 이 후보를 실행해 운영 API를 호출하거나 공식 저장소에 게시하지 않는다.
+- `catboost_price_forecaster/`: 로컬 사본에 있는 학습·예측·특성 구성 코드와 테스트. 원천/학습 데이터·학습 산출물·모델 가중치는 미포함.
+- `backend/`: Java/Spring 서비스·테스트·스키마 정의. 회원/게시글/가격/레시피 데이터 seed와 데이터별 패치 SQL은 제외.
+- `frontend/`: React/TypeScript 화면·API 클라이언트. 원본 미디어·폰트는 제외하고 새 중립 SVG로 대체. 합성 가격 생성 예제는 남기되 게시글·레시피 등 내용 예제는 빈 목록으로 대체했다.
+- `ai-server/`: 이 로컬 버전에는 Dockerfile과 requirements만 있고 `main.py`가 없다. 독립 FastAPI 서버가 완성돼 있다고 해석하지 않는다.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+소스와 직접 작성된 분류/정책 참조 CSV는 심사 대상으로 남긴다. 외부에서 생성된 대용량 원산지 매핑·거래 기반 가중치·원본 데이터는 포함하지 않는다. `auction_price_exclusions.csv`가 있는 자율 후보는 실제 거래 식별 행 대신 헤더만 있는 양식이다. **이 후보를 운영에 그대로 배포하면 안 된다.** 참고 데이터와 데이터 seed를 제외했으므로 기존 운영 화면과 모든 테스트를 그대로 재현하는 패키지가 아니다.
 
-## Add your files
+## 실제 실행한 로컬 검증
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+- Node 24 별도 시험 복사본에서 `npm ci --ignore-scripts --no-audit --no-fund` 후 프론트 타입 검사·Vite 빌드 통과.
+- 아래 대표 단위 테스트 11개 통과. 원본 Python 경로·캐시와 분리한 pytest 설정을 사용했고 실제 API·서버·Spark를 실행하지 않았다.
+- Python 전체 소스 구문 검사 통과. 제한된 비밀/키 패턴 점검과 원본 값 정확 일치 점검 결과는 검토 자료에 기록.
+- Java 25 환경 부재로 백엔드 테스트 미실행. Spark·Airflow 런타임·학습/추론·실제 수집/DB/API·전체 시스템 기동은 미검증.
 
+```sh
+cd frontend
+npm ci
+npm run build
+npm run dev
 ```
-cd existing_repo
-git remote add origin https://lab.ssafy.com/wnsdud1147/pjt-special.git
-git branch -M master
-git push -uf origin master
+
+데이터 쪽 Python 요구 패키지는 `data-infra/requirements/`를 따른다. 검증 환경은 Python 3.13이며 프로젝트별 실제 운영 버전은 별도 확인해야 한다. 독립 가상환경을 만들어 대표 테스트를 실행할 수 있다.
+
+```sh
+cd data-infra
+python -m pip install -r requirements/dev.txt -r requirements/collector.txt tzdata
+python -m pytest -c pytest.ini -q tests/unit/test_raw_bundle.py tests/unit/test_auction_api_keys.py tests/unit/test_price_calendar.py --basetemp=.pytest-tmp
 ```
 
-## Integrate with your tools
+Spark·외부 원산지 참조가 필요한 테스트는 위 목록에 넣지 않았다. 제외한 원본을 임의로 다시 담거나 테스트 기대값을 낮춰 통과시키지 않았다.
 
-* [Set up project integrations](https://lab.ssafy.com/wnsdud1147/pjt-special/-/settings/integrations)
+## 환경과 이용조건
 
-## Collaborate with your team
+실제 `.env`, 키, 운영 주소, 운영 Compose/CI, 원본 README/인수인계/포팅 문서, DB dump, 수집/크롤링 결과, 모델, 설치 의존성, Git 이력은 미포함이다. `.env.example`에는 변수 이름만 둔다. AI/외부 API를 사용하려면 본인이 발급받은 자격값과 사용 권한을 준비해야 한다.
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+`PROVENANCE.md`와 `DEPENDENCIES.json`을 확인한다. Gradle wrapper JAR는 동봉 Apache 2.0 라이선스와 스크립트 고지를 보존했다. 팀 코드 전체에 새 오픈소스 라이선스를 부여하지 않았고, 개별 의존성의 라이선스 검토가 전부 끝난 것도 아니다.
 
-## Test and Deploy
 
-Use the built-in continuous integration in GitLab.
-
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+체크리스트 재점검: `THIRD_PARTY_SOURCES.md`·`THIRD_PARTY_SOURCES.json`에 출처 선언을 보완했다. 실습 자료110파일/코드230단위와 직접 일치한 후보 파일·정규화 Python파일/셀·충분한 크기의 동일 Python함수는 각각0건이다. 이는 전체 제공 코드가 없거나 20% 이내라는 증명이 아니다. 수정·이름 변경·다른 언어·누락 제공 원본까지 검증하지 않았다.

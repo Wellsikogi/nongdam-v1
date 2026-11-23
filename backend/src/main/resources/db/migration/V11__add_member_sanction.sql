@@ -1,0 +1,5 @@
+ALTER TABLE members
+    ADD COLUMN IF NOT EXISTS suspended_until TIMESTAMP NULL;
+
+ALTER TABLE members
+    ADD COLUMN IF NOT EXISTS suspension_reason VARCHAR(500) NULL;

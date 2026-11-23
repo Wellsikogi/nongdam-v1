@@ -1,0 +1,393 @@
+"""MVP 데이터 계약에 포함되는 고정 기준정보."""
+
+ITEMS = (
+    {
+        "item_code": "CABBAGE",
+        "item_name": "배추",
+        "price_item_cd": "211",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+    },
+    {
+        "item_code": "ONION",
+        "item_name": "양파",
+        "price_item_cd": "245",
+        "auction_lclsf_cd": "12",
+        "auction_mclsf_cd": "01",
+    },
+    {
+        "item_code": "APPLE",
+        "item_name": "사과",
+        "price_item_cd": "411",
+        "auction_lclsf_cd": "06",
+        "auction_mclsf_cd": "01",
+    },
+    {
+        "item_code": "STRAWBERRY",
+        "item_name": "딸기",
+        "price_item_cd": "226",
+        "auction_lclsf_cd": "08",
+        "auction_mclsf_cd": "04",
+    },
+)
+
+
+REGIONS = (
+    {"region_code": 1, "region_name": "서울"},
+    {"region_code": 2, "region_name": "부산"},
+    {"region_code": 3, "region_name": "대구"},
+    {"region_code": 4, "region_name": "인천"},
+    {"region_code": 5, "region_name": "광주"},
+    {"region_code": 6, "region_name": "대전"},
+    {"region_code": 7, "region_name": "울산"},
+    {"region_code": 8, "region_name": "경기"},
+    {"region_code": 9, "region_name": "강원"},
+    {"region_code": 10, "region_name": "충북"},
+    {"region_code": 11, "region_name": "충남"},
+    {"region_code": 12, "region_name": "전북"},
+    {"region_code": 13, "region_name": "전남"},
+    {"region_code": 14, "region_name": "경북"},
+    {"region_code": 15, "region_name": "경남"},
+    {"region_code": 16, "region_name": "제주"},
+)
+
+
+PRICE_CITIES = (
+    {"city_code": "1101", "city_name": "서울"},
+    {"city_code": "2100", "city_name": "부산"},
+    {"city_code": "2200", "city_name": "대구"},
+    {"city_code": "2401", "city_name": "광주"},
+    {"city_code": "2501", "city_name": "대전"},
+)
+
+
+# 가격 API와 경매 API의 품종코드는 서로 다르다. 현재 검증한 가격
+# 품종만 명시적으로 연결하며 새로운 코드는 자동으로 포함하지 않는다.
+PRICE_VARIETY_MAPPINGS = (
+    {
+        "source": "retail",
+        "price_item_cd": "211",
+        "price_variety_cd": "02",
+        "price_variety_name": "여름(고랭지)",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_HIGHLAND",
+        "canonical_variety_name": "고랭지배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "05",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "211",
+        "price_variety_cd": "02",
+        "price_variety_name": "여름(고랭지)",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_HIGHLAND",
+        "canonical_variety_name": "고랭지배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "05",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "211",
+        "price_variety_cd": "01",
+        "price_variety_name": "봄",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_SPRING",
+        "canonical_variety_name": "봄배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "01",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "211",
+        "price_variety_cd": "01",
+        "price_variety_name": "봄",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_SPRING",
+        "canonical_variety_name": "봄배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "01",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "211",
+        "price_variety_cd": "03",
+        "price_variety_name": "가을",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_AUTUMN",
+        "canonical_variety_name": "김장(가을)배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "03",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "211",
+        "price_variety_cd": "03",
+        "price_variety_name": "가을",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_AUTUMN",
+        "canonical_variety_name": "김장(가을)배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "03",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "211",
+        "price_variety_cd": "06",
+        "price_variety_name": "월동",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_WINTER",
+        "canonical_variety_name": "월동배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "04",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "211",
+        "price_variety_cd": "06",
+        "price_variety_name": "월동",
+        "item_code": "CABBAGE",
+        "canonical_variety_code": "CABBAGE_WINTER",
+        "canonical_variety_name": "월동배추",
+        "auction_lclsf_cd": "10",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "04",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "245",
+        "price_variety_cd": "00",
+        "price_variety_name": "양파",
+        "item_code": "ONION",
+        "canonical_variety_code": "ONION_ITEM_LEVEL",
+        "canonical_variety_name": "양파 품목가격",
+        "auction_lclsf_cd": "12",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "",
+        "mapping_mode": "item_level",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "245",
+        "price_variety_cd": "00",
+        "price_variety_name": "양파",
+        "item_code": "ONION",
+        "canonical_variety_code": "ONION_ITEM_LEVEL",
+        "canonical_variety_name": "양파 품목가격",
+        "auction_lclsf_cd": "12",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "",
+        "mapping_mode": "item_level",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "411",
+        "price_variety_cd": "05",
+        "price_variety_name": "후지",
+        "item_code": "APPLE",
+        "canonical_variety_code": "APPLE_FUJI",
+        "canonical_variety_name": "후지",
+        "auction_lclsf_cd": "06",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "03",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "411",
+        "price_variety_cd": "05",
+        "price_variety_name": "후지",
+        "item_code": "APPLE",
+        "canonical_variety_code": "APPLE_FUJI",
+        "canonical_variety_name": "후지",
+        "auction_lclsf_cd": "06",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "03",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "411",
+        "price_variety_cd": "06",
+        "price_variety_name": "쓰가루(아오리)",
+        "item_code": "APPLE",
+        "canonical_variety_code": "APPLE_AORI",
+        "canonical_variety_name": "아오리",
+        "auction_lclsf_cd": "06",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "04",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "411",
+        "price_variety_cd": "07",
+        "price_variety_name": "홍로",
+        "item_code": "APPLE",
+        "canonical_variety_code": "APPLE_HONGRO",
+        "canonical_variety_name": "홍로",
+        "auction_lclsf_cd": "06",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "17",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "411",
+        "price_variety_cd": "06",
+        "price_variety_name": "쓰가루(아오리)",
+        "item_code": "APPLE",
+        "canonical_variety_code": "APPLE_AORI",
+        "canonical_variety_name": "아오리",
+        "auction_lclsf_cd": "06",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "04",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "411",
+        "price_variety_cd": "07",
+        "price_variety_name": "홍로",
+        "item_code": "APPLE",
+        "canonical_variety_code": "APPLE_HONGRO",
+        "canonical_variety_name": "홍로",
+        "auction_lclsf_cd": "06",
+        "auction_mclsf_cd": "01",
+        "auction_sclsf_cd": "17",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "retail",
+        "price_item_cd": "226",
+        "price_variety_cd": "00",
+        "price_variety_name": "설향",
+        "item_code": "STRAWBERRY",
+        "canonical_variety_code": "STRAWBERRY_SEOLHYANG",
+        "canonical_variety_name": "설향",
+        "auction_lclsf_cd": "08",
+        "auction_mclsf_cd": "04",
+        "auction_sclsf_cd": "13",
+        "mapping_mode": "exact_variety",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "226",
+        "price_variety_cd": "00",
+        "price_variety_name": "설향",
+        "item_code": "STRAWBERRY",
+        "canonical_variety_code": "STRAWBERRY_SEOLHYANG",
+        "canonical_variety_name": "설향",
+        "auction_lclsf_cd": "08",
+        "auction_mclsf_cd": "04",
+        "auction_sclsf_cd": "13",
+        "mapping_mode": "exact_variety",
+    },
+)
+
+
+# 계절 세부가격과 품목가격의 포함 관계 및 경매 품종 교차매핑이 불명확한
+# 경우다. Silver에는 보존하되 Gold 집계에서는 검토된 제외로 기록한다.
+PRICE_VARIETY_EXCLUSIONS = (
+    {
+        "source": "retail",
+        "price_item_cd": "245",
+        "price_variety_cd": "02",
+        "price_variety_name": "햇양파",
+        "item_code": "ONION",
+        "canonical_variety_code": "ONION_FRESH_UNRESOLVED",
+        "canonical_variety_name": "햇양파",
+        "mapping_mode": "unresolved_gold_excluded",
+        "exclusion_reason": "unclear_scope_and_no_exact_auction_crosswalk",
+    },
+    {
+        "source": "wholesale",
+        "price_item_cd": "245",
+        "price_variety_cd": "02",
+        "price_variety_name": "햇양파",
+        "item_code": "ONION",
+        "canonical_variety_code": "ONION_FRESH_UNRESOLVED",
+        "canonical_variety_name": "햇양파",
+        "mapping_mode": "unresolved_gold_excluded",
+        "exclusion_reason": "unclear_scope_and_no_exact_auction_crosswalk",
+    },
+)
+
+
+# KAMIS 중도매 조사시장과 공영도매시장 기준정보의 명시적 연결이다.
+WHOLESALE_MARKET_MAPPINGS = (
+    {
+        "price_market_cd": "0110211",
+        "price_market_name": "가락도매",
+        "city_code": "1101",
+        "city_name": "서울",
+        "auction_market_cd": "110001",
+        "auction_market_name": "서울가락",
+    },
+    {
+        "price_market_cd": "0210042",
+        "price_market_name": "엄궁도매",
+        "city_code": "2100",
+        "city_name": "부산",
+        "auction_market_cd": "210001",
+        "auction_market_name": "부산엄궁",
+    },
+    {
+        "price_market_cd": "0220021",
+        "price_market_name": "북부도매",
+        "city_code": "2200",
+        "city_name": "대구",
+        "auction_market_cd": "220001",
+        "auction_market_name": "대구북부",
+    },
+    {
+        "price_market_cd": "0240123",
+        "price_market_name": "서부도매",
+        "city_code": "2401",
+        "city_name": "광주",
+        "auction_market_cd": "240004",
+        "auction_market_name": "광주서부",
+    },
+    {
+        "price_market_cd": "0250113",
+        "price_market_name": "오정도매",
+        "city_code": "2501",
+        "city_name": "대전",
+        "auction_market_cd": "250001",
+        "auction_market_name": "대전오정",
+    },
+)
+
+
+CONTRACT_VERSION = "v0.2"
+ITEM_MAPPING_VERSION = "mvp_item_v1"
+PRICE_VARIETY_MAPPING_VERSION = "mvp_price_variety_v4"
+WHOLESALE_MARKET_MAPPING_VERSION = "mvp_wholesale_market_v1"
+SHIPMENT_GOLD_VERSION = "mvp_regional_shipment_v4"
+ASOS_SILVER_VERSION = "mvp_asos_silver_v1"
+ASOS_STATION_SELECTION_VERSION = "mvp_asos_station_selection_v1"
+FORECAST_GRID_MAPPING_VERSION = "mvp_forecast_grid_mapping_v1"
+SHORT_FORECAST_BRONZE_VERSION = "mvp_short_forecast_grid_bronze_v1"
+SHORT_FORECAST_SILVER_VERSION = "mvp_short_forecast_daily_grid_silver_v1"
+MID_FORECAST_BRONZE_VERSION = "mvp_mid_forecast_bronze_v1"
+MID_FORECAST_REGION_MAPPING_VERSION = "mvp_mid_forecast_region_mapping_v1"
+MID_FORECAST_SILVER_VERSION = "mvp_mid_forecast_regional_silver_v2"
+WEATHER_FORECAST_GOLD_VERSION = "mvp_regional_weather_forecast_v3"
+STANDARD_CODE_BRONZE_VERSION = "mvp_standard_code_bronze_v1"
+STATION_REFERENCE_BRONZE_VERSION = "mvp_station_reference_bronze_v1"
+WEATHER_GOLD_VERSION = "mvp_regional_weather_daily_v1"

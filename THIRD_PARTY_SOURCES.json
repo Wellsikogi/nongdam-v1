@@ -1,0 +1,1391 @@
+{
+  "npm_direct": [
+    {
+      "name": "@phosphor-icons/react",
+      "declared_constraint": "^2.1.10",
+      "locked_version": "2.1.10",
+      "license_metadata": "MIT",
+      "repository_metadata": "phosphor-icons/react",
+      "homepage_metadata": "https://phosphoricons.com",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "@tailwindcss/vite",
+      "declared_constraint": "^4.1.11",
+      "locked_version": "4.3.3",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/tailwindlabs/tailwindcss.git",
+      "homepage_metadata": "https://tailwindcss.com",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "@types/react",
+      "declared_constraint": "^18.3.18",
+      "locked_version": "18.3.31",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "homepage_metadata": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "@types/react-dom",
+      "declared_constraint": "^18.3.5",
+      "locked_version": "18.3.7",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+      "homepage_metadata": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-dom",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "declared_constraint": "^4.3.4",
+      "locked_version": "4.7.0",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/vitejs/vite-plugin-react.git",
+      "homepage_metadata": "https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#readme",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "lenis",
+      "declared_constraint": "^1.3.26",
+      "locked_version": "1.3.26",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/darkroomengineering/lenis.git",
+      "homepage_metadata": "https://github.com/darkroomengineering/lenis",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "react",
+      "declared_constraint": "^18.3.1",
+      "locked_version": "18.3.1",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/facebook/react.git",
+      "homepage_metadata": "https://reactjs.org/",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "react-dom",
+      "declared_constraint": "^18.3.1",
+      "locked_version": "18.3.1",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/facebook/react.git",
+      "homepage_metadata": "https://reactjs.org/",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "react-router-dom",
+      "declared_constraint": "^6.30.0",
+      "locked_version": "6.30.6",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/remix-run/react-router",
+      "homepage_metadata": "",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "tailwindcss",
+      "declared_constraint": "^4.1.11",
+      "locked_version": "4.3.3",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/tailwindlabs/tailwindcss.git",
+      "homepage_metadata": "https://tailwindcss.com",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "typescript",
+      "declared_constraint": "^5.7.3",
+      "locked_version": "5.9.3",
+      "license_metadata": "Apache-2.0",
+      "repository_metadata": "https://github.com/microsoft/TypeScript.git",
+      "homepage_metadata": "https://www.typescriptlang.org/",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    },
+    {
+      "name": "vite",
+      "declared_constraint": "^5.4.11",
+      "locked_version": "5.4.21",
+      "license_metadata": "MIT",
+      "repository_metadata": "https://github.com/vitejs/vite.git",
+      "homepage_metadata": "https://vite.dev",
+      "evidence": "frontend/package.json + package-lock.json + installed package.json; no upstream website verification"
+    }
+  ],
+  "npm_transitive": [
+    {
+      "package": "@babel/code-frame",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/compat-data",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/core",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/generator",
+      "version": "7.29.8",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-compilation-targets",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-globals",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-module-imports",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-module-transforms",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-plugin-utils",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-string-parser",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helper-validator-option",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/helpers",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/parser",
+      "version": "7.29.8",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/plugin-transform-react-jsx-self",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/plugin-transform-react-jsx-source",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/template",
+      "version": "7.29.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/traverse",
+      "version": "7.29.8",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@babel/types",
+      "version": "7.29.8",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/aix-ppc64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/android-arm",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/android-arm64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/android-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/darwin-arm64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/darwin-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/freebsd-arm64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/freebsd-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-arm",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-arm64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-ia32",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-loong64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-mips64el",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-ppc64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-riscv64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-s390x",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/linux-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/netbsd-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/openbsd-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/sunos-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/win32-arm64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/win32-ia32",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@esbuild/win32-x64",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@jridgewell/gen-mapping",
+      "version": "0.3.13",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@jridgewell/remapping",
+      "version": "2.3.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@jridgewell/resolve-uri",
+      "version": "3.1.2",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@jridgewell/sourcemap-codec",
+      "version": "1.5.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@napi-rs/lzma-linux-x64-gnu",
+      "version": "1.5.1",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@phosphor-icons/react",
+      "version": "2.1.10",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@remix-run/router",
+      "version": "1.23.4",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rolldown/pluginutils",
+      "version": "1.0.0-beta.27",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-android-arm-eabi",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-android-arm64",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-darwin-arm64",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-darwin-x64",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-freebsd-arm64",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-freebsd-x64",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm-gnueabihf",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm-musleabihf",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm64-gnu",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-arm64-musl",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-loong64-gnu",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-loong64-musl",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-ppc64-gnu",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-ppc64-musl",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-riscv64-gnu",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-riscv64-musl",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-s390x-gnu",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-x64-gnu",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-linux-x64-musl",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-openbsd-x64",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-openharmony-arm64",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-win32-arm64-msvc",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-win32-ia32-msvc",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/node",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-android-arm64",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-darwin-arm64",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-darwin-x64",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-freebsd-x64",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-linux-arm-gnueabihf",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-linux-arm64-gnu",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-linux-arm64-musl",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-linux-x64-gnu",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-linux-x64-musl",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-wasm32-wasi",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-win32-arm64-msvc",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/oxide-win32-x64-msvc",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@tailwindcss/vite",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/babel__core",
+      "version": "7.20.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/babel__generator",
+      "version": "7.27.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/babel__template",
+      "version": "7.4.4",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/babel__traverse",
+      "version": "7.28.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/estree",
+      "version": "1.0.9",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/prop-types",
+      "version": "15.7.15",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/react",
+      "version": "18.3.31",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@types/react-dom",
+      "version": "18.3.7",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "@vitejs/plugin-react",
+      "version": "4.7.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "baseline-browser-mapping",
+      "version": "2.11.18",
+      "declared_license": "Apache-2.0"
+    },
+    {
+      "package": "browserslist",
+      "version": "4.28.8",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "caniuse-lite",
+      "version": "1.0.30001809",
+      "declared_license": "CC-BY-4.0"
+    },
+    {
+      "package": "convert-source-map",
+      "version": "2.0.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "csstype",
+      "version": "3.2.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "debug",
+      "version": "4.4.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "detect-libc",
+      "version": "2.1.2",
+      "declared_license": "Apache-2.0"
+    },
+    {
+      "package": "electron-to-chromium",
+      "version": "1.5.412",
+      "declared_license": "ISC"
+    },
+    {
+      "package": "enhanced-resolve",
+      "version": "5.24.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "esbuild",
+      "version": "0.21.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "escalade",
+      "version": "3.2.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "fsevents",
+      "version": "2.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "gensync",
+      "version": "1.0.0-beta.2",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "graceful-fs",
+      "version": "4.2.11",
+      "declared_license": "ISC"
+    },
+    {
+      "package": "jiti",
+      "version": "2.7.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "js-tokens",
+      "version": "4.0.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "jsesc",
+      "version": "3.1.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "json5",
+      "version": "2.2.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "lenis",
+      "version": "1.3.26",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "lightningcss",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-android-arm64",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-darwin-arm64",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-darwin-x64",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-freebsd-x64",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-linux-arm-gnueabihf",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-linux-arm64-gnu",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-linux-arm64-musl",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-linux-x64-gnu",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-linux-x64-musl",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-win32-arm64-msvc",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "lightningcss-win32-x64-msvc",
+      "version": "1.32.0",
+      "declared_license": "MPL-2.0"
+    },
+    {
+      "package": "loose-envify",
+      "version": "1.4.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "lru-cache",
+      "version": "5.1.1",
+      "declared_license": "ISC"
+    },
+    {
+      "package": "magic-string",
+      "version": "0.30.21",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "ms",
+      "version": "2.1.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "nanoid",
+      "version": "3.3.18",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "node-releases",
+      "version": "2.0.53",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "picocolors",
+      "version": "1.1.1",
+      "declared_license": "ISC"
+    },
+    {
+      "package": "postcss",
+      "version": "8.5.26",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "react",
+      "version": "18.3.1",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "react-dom",
+      "version": "18.3.1",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "react-refresh",
+      "version": "0.17.0",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "react-router",
+      "version": "6.30.6",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "react-router-dom",
+      "version": "6.30.6",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "rollup",
+      "version": "4.62.5",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "scheduler",
+      "version": "0.23.2",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "semver",
+      "version": "6.3.1",
+      "declared_license": "ISC"
+    },
+    {
+      "package": "source-map-js",
+      "version": "1.2.1",
+      "declared_license": "BSD-3-Clause"
+    },
+    {
+      "package": "tailwindcss",
+      "version": "4.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "tapable",
+      "version": "2.3.3",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "typescript",
+      "version": "5.9.3",
+      "declared_license": "Apache-2.0"
+    },
+    {
+      "package": "update-browserslist-db",
+      "version": "1.3.1",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "vite",
+      "version": "5.4.21",
+      "declared_license": "MIT"
+    },
+    {
+      "package": "yallist",
+      "version": "3.1.1",
+      "declared_license": "ISC"
+    }
+  ],
+  "python_declared": [
+    {
+      "name": "fastapi",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "fastapi>=0.110.0"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "uvicorn",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "uvicorn[standard]>=0.28.0"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "pydantic",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "pydantic>=2.6.0"
+        },
+        {
+          "file": "data-infra/requirements/collector.txt",
+          "requirement": "pydantic==2.13.4"
+        }
+      ],
+      "local_metadata": {
+        "installed_version": "2.13.4",
+        "license_metadata": "MIT",
+        "project_urls": [
+          {
+            "label": "Homepage",
+            "url": "https://github.com/pydantic/pydantic"
+          },
+          {
+            "label": "Documentation",
+            "url": "https://docs.pydantic.dev"
+          },
+          {
+            "label": "Funding",
+            "url": "https://github.com/sponsors/samuelcolvin"
+          },
+          {
+            "label": "Source",
+            "url": "https://github.com/pydantic/pydantic"
+          },
+          {
+            "label": "Changelog",
+            "url": "https://docs.pydantic.dev/latest/changelog/"
+          }
+        ]
+      },
+      "upstream_website_verified": false
+    },
+    {
+      "name": "pandas",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "pandas>=2.2.0"
+        },
+        {
+          "file": "catboost_price_forecaster/requirements.txt",
+          "requirement": "pandas==2.3.2"
+        },
+        {
+          "file": "data-infra/requirements/forecaster.txt",
+          "requirement": "pandas==2.3.2"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "numpy",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "numpy>=1.26.0"
+        },
+        {
+          "file": "catboost_price_forecaster/requirements.txt",
+          "requirement": "numpy==2.2.6"
+        },
+        {
+          "file": "data-infra/requirements/forecaster.txt",
+          "requirement": "numpy==2.2.6"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "scikit-learn",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "scikit-learn>=1.4.0"
+        },
+        {
+          "file": "catboost_price_forecaster/requirements.txt",
+          "requirement": "scikit-learn==1.7.2"
+        },
+        {
+          "file": "data-infra/requirements/forecaster.txt",
+          "requirement": "scikit-learn==1.7.2"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "catboost",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "catboost==1.2.10"
+        },
+        {
+          "file": "catboost_price_forecaster/requirements.txt",
+          "requirement": "catboost==1.2.8"
+        },
+        {
+          "file": "data-infra/requirements/forecaster.txt",
+          "requirement": "catboost==1.2.8"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "psycopg2-binary",
+      "declarations": [
+        {
+          "file": "ai-server/requirements.txt",
+          "requirement": "psycopg2-binary>=2.9.9"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "apache-airflow",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/airflow.txt",
+          "requirement": "apache-airflow==3.3.1"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "apache-airflow-providers-apache-spark",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/airflow.txt",
+          "requirement": "apache-airflow-providers-apache-spark==6.3.2"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "pyspark",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/airflow.txt",
+          "requirement": "pyspark==4.2.0"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    },
+    {
+      "name": "requests",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/collector.txt",
+          "requirement": "requests==2.34.2"
+        },
+        {
+          "file": "data-infra/scripts/requirements_auction_standalone.txt",
+          "requirement": "requests>=2.31,<3"
+        },
+        {
+          "file": "data-infra/scripts/requirements_short_forecast_standalone.txt",
+          "requirement": "requests>=2.31.0,<3.0.0"
+        }
+      ],
+      "local_metadata": {
+        "installed_version": "2.34.2",
+        "license_metadata": "Apache-2.0",
+        "project_urls": [
+          {
+            "label": "Documentation",
+            "url": "https://requests.readthedocs.io"
+          },
+          {
+            "label": "Source",
+            "url": "https://github.com/psf/requests"
+          }
+        ]
+      },
+      "upstream_website_verified": false
+    },
+    {
+      "name": "python-dotenv",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/collector.txt",
+          "requirement": "python-dotenv==1.2.3"
+        }
+      ],
+      "local_metadata": {
+        "installed_version": "1.2.3",
+        "license_metadata": "BSD-3-Clause",
+        "project_urls": [
+          {
+            "label": "Source",
+            "url": "https://github.com/theskumar/python-dotenv"
+          }
+        ]
+      },
+      "upstream_website_verified": false
+    },
+    {
+      "name": "tenacity",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/collector.txt",
+          "requirement": "tenacity==9.1.4"
+        }
+      ],
+      "local_metadata": {
+        "installed_version": "9.1.4",
+        "license_metadata": "Apache 2.0",
+        "project_urls": [
+          {
+            "label": "Home-page",
+            "url": "https://github.com/jd/tenacity"
+          }
+        ]
+      },
+      "upstream_website_verified": false
+    },
+    {
+      "name": "pytest",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/dev.txt",
+          "requirement": "pytest==9.1.1"
+        }
+      ],
+      "local_metadata": {
+        "installed_version": "9.1.1",
+        "license_metadata": "MIT",
+        "project_urls": [
+          {
+            "label": "Changelog",
+            "url": "https://docs.pytest.org/en/stable/changelog.html"
+          },
+          {
+            "label": "Contact",
+            "url": "https://docs.pytest.org/en/stable/contact.html"
+          },
+          {
+            "label": "Funding",
+            "url": "https://docs.pytest.org/en/stable/sponsor.html"
+          },
+          {
+            "label": "Homepage",
+            "url": "https://docs.pytest.org/en/latest/"
+          },
+          {
+            "label": "Source",
+            "url": "https://github.com/pytest-dev/pytest"
+          },
+          {
+            "label": "Tracker",
+            "url": "https://github.com/pytest-dev/pytest/issues"
+          }
+        ]
+      },
+      "upstream_website_verified": false
+    },
+    {
+      "name": "ruff",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/dev.txt",
+          "requirement": "ruff==0.16.5"
+        }
+      ],
+      "local_metadata": {
+        "installed_version": "0.16.5",
+        "license_metadata": "MIT",
+        "project_urls": [
+          {
+            "label": "Changelog",
+            "url": "https://github.com/astral-sh/ruff/blob/main/CHANGELOG.md"
+          },
+          {
+            "label": "Documentation",
+            "url": "https://docs.astral.sh/ruff/"
+          },
+          {
+            "label": "Repository",
+            "url": "https://github.com/astral-sh/ruff"
+          },
+          {
+            "label": "Home-page",
+            "url": "https://docs.astral.sh/ruff"
+          }
+        ]
+      },
+      "upstream_website_verified": false
+    },
+    {
+      "name": "pyarrow",
+      "declarations": [
+        {
+          "file": "data-infra/requirements/forecaster.txt",
+          "requirement": "pyarrow>=18"
+        }
+      ],
+      "local_metadata": null,
+      "upstream_website_verified": false
+    }
+  ],
+  "maven_declared": [
+    {
+      "scope": "implementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-data-jpa",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "implementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-webmvc",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "implementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-security",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "implementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-validation",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "implementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-mail",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "implementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-flyway",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "implementation",
+      "group": "org.flywaydb",
+      "artifact": "flyway-database-postgresql",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "implementation",
+      "group": "io.jsonwebtoken",
+      "artifact": "jjwt-api",
+      "version": "0.12.6",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "runtimeOnly",
+      "group": "io.jsonwebtoken",
+      "artifact": "jjwt-impl",
+      "version": "0.12.6",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "runtimeOnly",
+      "group": "io.jsonwebtoken",
+      "artifact": "jjwt-jackson",
+      "version": "0.12.6",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "compileOnly",
+      "group": "org.projectlombok",
+      "artifact": "lombok",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "runtimeOnly",
+      "group": "org.postgresql",
+      "artifact": "postgresql",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "annotationProcessor",
+      "group": "org.projectlombok",
+      "artifact": "lombok",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "testImplementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-data-jpa-test",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "testImplementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-webmvc-test",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "testImplementation",
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-test",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "testRuntimeOnly",
+      "group": "com.h2database",
+      "artifact": "h2",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "testCompileOnly",
+      "group": "org.projectlombok",
+      "artifact": "lombok",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "testRuntimeOnly",
+      "group": "org.junit.platform",
+      "artifact": "junit-platform-launcher",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    },
+    {
+      "scope": "testAnnotationProcessor",
+      "group": "org.projectlombok",
+      "artifact": "lombok",
+      "version": "MANAGED_BY_SPRING_BOOT",
+      "license": "NOT_VERIFIED",
+      "evidence": "backend/build.gradle declaration; runtime resolution/upstream terms not inspected"
+    }
+  ],
+  "gradle_wrapper": {
+    "bundled_license": "backend/gradle/wrapper/LICENSE",
+    "license_verified_from_jar": "Apache License Version 2.0 text preserved",
+    "team_authored": false
+  },
+  "note": "Local declarations are attribution evidence, not complete license compliance or a new license grant. No missing license is guessed."
+}
