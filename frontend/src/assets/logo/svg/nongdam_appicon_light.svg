@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Portfolio placeholder"><rect width="128" height="128" rx="20" fill="#eef1ec"/><circle cx="64" cy="64" r="32" fill="#71886f"/><path d="M45 68h38M64 49v38" stroke="#fff" stroke-width="5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<rect x="0" y="0" width="1024" height="1024" fill="#F7F4EA"/>
+<g transform="translate(143.84,136.00) scale(7.3632)">
+<path d="M11,95 L32,66 L44,79 L70,18" fill="none" stroke="#1B4B3A" stroke-width="12.26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.00,72.00 C36.95,57.23 23.65,50.01 3.00,53.00 C11.75,71.95 25.05,79.17 38.00,72.00 Z" fill="#35B183"/>
+<path d="M33.80,69.72 L9.30,56.42" fill="none" stroke="#F7F4EA" stroke-width="1.02" stroke-linecap="round" opacity="0.92"/>
+<path d="M24.00,64.40 L20.10,55.72" fill="none" stroke="#F7F4EA" stroke-width="0.78" stroke-linecap="round" opacity="0.92"/>
+<path d="M24.00,64.40 L14.59,65.86" fill="none" stroke="#F7F4EA" stroke-width="0.78" stroke-linecap="round" opacity="0.92"/>
+<path d="M52.00,64.00 C66.07,72.22 80.89,64.62 91.00,44.00 C68.35,40.18 53.53,47.78 52.00,64.00 Z" fill="#12A05A"/>
+<path d="M56.68,61.60 L83.98,47.60" fill="none" stroke="#F7F4EA" stroke-width="1.02" stroke-linecap="round" opacity="0.92"/>
+<path d="M67.60,56.00 L77.91,57.86" fill="none" stroke="#F7F4EA" stroke-width="0.78" stroke-linecap="round" opacity="0.92"/>
+<path d="M67.60,56.00 L72.11,46.55" fill="none" stroke="#F7F4EA" stroke-width="0.78" stroke-linecap="round" opacity="0.92"/>
+<path d="M67.00,23.00 C79.89,28.00 91.29,19.64 97.00,1.00 C77.51,0.84 66.11,9.20 67.00,23.00 Z" fill="#C9891C"/>
+<path d="M70.60,20.36 L91.60,4.96" fill="none" stroke="#F7F4EA" stroke-width="1.02" stroke-linecap="round" opacity="0.92"/>
+<path d="M79.00,14.20 L87.89,14.37" fill="none" stroke="#F7F4EA" stroke-width="0.78" stroke-linecap="round" opacity="0.92"/>
+<path d="M79.00,14.20 L81.51,5.67" fill="none" stroke="#F7F4EA" stroke-width="0.78" stroke-linecap="round" opacity="0.92"/>
+</g>
+</svg>

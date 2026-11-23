@@ -4,7 +4,7 @@ import { cn } from '../../lib/cn';
 /**
  * 원형 프로필 사진.
  *
- * 사진을 등록하지 않았으면 기본 프로필 이미지(/icons/profile.svg — 회색 테두리
+ * 사진을 등록하지 않았으면 기본 프로필 이미지(/icons/profile.png — 회색 테두리
  * 원 안에 검은 사람)로 대체한다. 예전에는 닉네임 첫 글자를 넣었는데, 헤더(작은
  * 원)와 마이페이지(큰 원)가 서로 다른 모습이 되기 쉬워 한 컴포넌트로 모아 두 곳이
  * 같은 대체 이미지를 쓰게 했다.
@@ -35,7 +35,7 @@ export default function ProfileAvatar({
       style={{ width: size, height: size }}
     >
       <img
-        src={user.avatarUrl ?? '/icons/profile.svg'}
+        src={user.avatarUrl ?? '/icons/profile.png'}
         alt={alt}
         className={cn('size-full', user.avatarUrl ? 'object-cover' : 'object-contain')}
       />

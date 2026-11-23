@@ -13,7 +13,7 @@ export function usePostLikeToast() {
 
   return (title: string, liked: boolean) =>
     showToast({
-      icon: <img src="/icons/heart.svg" alt="" className="size-[26px] shrink-0 object-contain" />,
+      icon: <img src="/icons/heart.png" alt="" className="size-[26px] shrink-0 object-contain" />,
       message: liked
         ? `${withParticle(title, '을', '를')} 좋아요한 게시글에 추가했습니다.`
         : `${withParticle(title, '을', '를')} 좋아요한 게시글에서 제외했습니다.`,

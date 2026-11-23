@@ -179,7 +179,7 @@ export default function NotificationBell({
         )}
       >
         <img
-          src="/system-icons/Notification_mark.svg"
+          src="/system-icons/Notification_mark.png"
           alt=""
           className="size-[19px] object-contain group-hover:bell-swing"
         />

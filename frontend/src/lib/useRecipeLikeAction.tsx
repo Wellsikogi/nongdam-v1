@@ -7,7 +7,7 @@ import { useToast } from '../context/ToastContext';
 import { withParticle } from './korean';
 
 const HEART_ICON = (
-  <img src="/icons/heart.svg" alt="" className="size-[26px] shrink-0 object-contain" />
+  <img src="/icons/heart.png" alt="" className="size-[26px] shrink-0 object-contain" />
 );
 
 /**

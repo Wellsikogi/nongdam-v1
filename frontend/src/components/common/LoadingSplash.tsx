@@ -79,7 +79,7 @@ export default function LoadingSplash() {
         {order.map((id, i) => (
           <img
             key={id}
-            src={`/produce-icons/${id}.svg`}
+            src={`/produce-icons/${id}.png`}
             alt=""
             aria-hidden="true"
             className={cn(

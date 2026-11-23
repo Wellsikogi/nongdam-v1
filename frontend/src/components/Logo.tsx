@@ -17,8 +17,8 @@ import { cn } from '../lib/cn';
  * CSS 필터로 흉내내지 않고 전용 반전 아트워크를 쓴다.
  */
 const MARK_SRC = {
-  color: '/logo-mark.svg',
-  onDark: '/logo-mark-light.svg',
+  color: '/logo-mark.png',
+  onDark: '/logo-mark-light.png',
 } as const;
 
 type MarkTone = keyof typeof MARK_SRC;

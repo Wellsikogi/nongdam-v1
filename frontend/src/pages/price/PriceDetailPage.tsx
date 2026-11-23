@@ -70,7 +70,7 @@ export default function PriceDetailPage() {
     const next = !alertOn;
     setAlertOn(next);
     showToast({
-      icon: <img src="/icons/bell.svg" alt="" className="size-[26px] shrink-0 object-contain" />,
+      icon: <img src="/icons/bell.png" alt="" className="size-[26px] shrink-0 object-contain" />,
       message: `${item.name} 가격 알림을 ${next ? '받습니다' : '받지 않습니다'}.`,
       actionLabel: '알림 설정 보기',
       actionTo: '/mypage',

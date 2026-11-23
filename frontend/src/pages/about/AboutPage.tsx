@@ -15,7 +15,7 @@ import { cn } from '../../lib/cn';
  *
  * QA: "소개 섹션 텍스트 축소, 이미지·사진 중심으로 전환". 문단으로 설명하던 것을 전부
  * **보이는 것**으로 바꿨다 — 품목 아이콘 모자이크, 실제 화면과 같은 그래프 · 요인 칩 · 레시피
- * 영상 썸네일(유튜브 실제 이미지) · 커뮤니티 알림 카드. 글은 제목 한 줄 + 설명 한 줄까지만 둔다.
+ * 레시피 미리보기 · 커뮤니티 알림 카드. 글은 제목 한 줄 + 설명 한 줄까지만 둔다.
  *
  * 그래프 · 칩은 진짜 데이터가 아니라 **모양을 보여주는 예시**다. 소개 페이지가 가격 API 를
  * 매번 부르면 느려지고, 값이 바뀌면 설명이 어긋난다. 예시임을 카드 안에 적어둔다.
@@ -52,30 +52,22 @@ const SAMPLE_FACTORS = [
   { label: '산지 비 예보', direction: 'up' },
 ] as const;
 
-/**
- * 레시피 썸네일 — 실제 서비스 레시피의 유튜브 영상 ID. 사진이 있는 유일한 데이터라
- * 소개 페이지의 "사진" 역할을 맡는다. 레시피가 내려가면 썸네일이 회색으로 보일 뿐 깨지지 않는다.
- */
-const SAMPLE_RECIPES = [
-  { id: '781', youtubeId: 'E0_C7pZOa98', title: '막김치' },
-  { id: '694', youtubeId: 'Pxqz9vPSOFI', title: '바지락칼국수' },
-  { id: '709', youtubeId: 'BmlK4bl6olI', title: '애호박찌개' },
-  { id: '534', youtubeId: 'xuLiwRyKwNw', title: '콩비지 닭볶음탕' },
-] as const;
+/** 레시피 미리보기 자료. 반출본에는 실제 영상·레시피 콘텐츠를 넣지 않는다. */
+const SAMPLE_RECIPES: ReadonlyArray<{ id: string; youtubeId: string; title: string }> = [];
 
 const DATA_SOURCES = [
   {
     name: '농산물유통정보(KAMIS)',
     caption: '가격',
     href: 'https://www.kamis.or.kr/customer/main/main.do',
-    src: '/source-logos/kamis.svg',
+    src: '/source-logos/kamis.png',
     imgClassName: 'h-8 w-auto object-contain',
   },
   {
     name: '기상청',
     caption: '날씨',
     href: 'https://www.weather.go.kr/w/index.do',
-    src: '/source-logos/kma.svg',
+    src: '/source-logos/kma.png',
     imgClassName: 'h-[52px] w-auto object-contain',
   },
 ] as const;
@@ -183,7 +175,7 @@ export default function AboutPage() {
           <SampleTag />
         </ShowcaseCard>
 
-        {/* 3. 레시피 — 실제 영상 썸네일 */}
+        {/* 3. 레시피 미리보기 */}
         <ShowcaseCard
           title="재료비가 싸진 날의 레시피"
           caption="영상으로 보는 레시피에 오늘 재료비를 붙여드려요"

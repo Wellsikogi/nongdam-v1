@@ -1,0 +1,787 @@
+{
+  "project": "special",
+  "assets": [
+    {
+      "path": "frontend/public/favicon.png",
+      "size": 43718,
+      "sha256": "d01c5b60a2f463c6f6a13c97268d2e520c1808d4a88bd744a384e1f07b5cb7b4",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/icons/bell.png",
+      "size": 20068,
+      "sha256": "d23bba080284271d7079037e44a6154d0b744cbdb9ddc72e2960ab96b50ba9d0",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "0aa96b2|2026-09-01|CHO KYU HONG|feat/fe/가격 정보 페이지 구조 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/icons/heart.png",
+      "size": 19088,
+      "sha256": "9581cb56b1b1e9b13405eac16907c9e4233b580e5195c1c9d1db80a7f91b4a4f",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5fa599|2026-09-08|CHO KYU HONG|fix/fe/아이콘 수정, 메인 하단 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/icons/profile.png",
+      "size": 25198,
+      "sha256": "4b9d8f8405dd706f4cd426641dceed90ec866792b65fe9ae990957d78cbaa52c",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5fa599|2026-09-08|CHO KYU HONG|fix/fe/아이콘 수정, 메인 하단 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/logo-mark-light.png",
+      "size": 133026,
+      "sha256": "71ba824ee751f8d0638db14f37f667bbb99660cbaa81b471184c1512604ab599",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/logo-mark.png",
+      "size": 121668,
+      "sha256": "038ea64d8f80cfc2f48a15a80ce640f985a7ad3681d17a22b32a4961465d7a2d",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/apple.png",
+      "size": 53473,
+      "sha256": "68fe16b49f0888ad9c5c4be886bf21d2398da7fb423148f5b09597e1903c67ce",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "9f90b8e|2026-08-26|CHO KYU HONG|feat/fe/아이콘, 폰트 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/asparagus.png",
+      "size": 38647,
+      "sha256": "92434305c1279d3f14de8de4150b83f75d67333edded5b48e6e21a54db40fa6c",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/bacon.png",
+      "size": 32720,
+      "sha256": "cc70474792e1a7f0267e4894058c23d42bdf6f35dbe7dd67625bd567e84d5c8b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/banana.png",
+      "size": 35459,
+      "sha256": "572f039b3012b48738321736c3534652798957cd5718d5d1383091757b5a745a",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/barley.png",
+      "size": 24771,
+      "sha256": "ff3b4b80c608c31bfcd5c8278fe248f9f5cbfd084d320392e8efad3072cabebe",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/beans.png",
+      "size": 55331,
+      "sha256": "4b00bc37bfd596c3871ca9b5a802ec37d71d391d12d03c583557fb5396d258f5",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/beef.png",
+      "size": 33747,
+      "sha256": "2aced58b6ea3fcf5d2c31276fa512849a533cf193b42541d3e4fa2b33a6d43c1",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/blueberry.png",
+      "size": 20993,
+      "sha256": "3b7205ad32203fc2e2c51fc1c23ebad498a8a9fa19e15d47833a7c9191d81c98",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/bokchoy.png",
+      "size": 42062,
+      "sha256": "ec87269f5bb3acad34f22e12a4bcabb4fa6b22743c47ac090b4baa1a665f3392",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/bread.png",
+      "size": 27407,
+      "sha256": "4db60b3bce8b7d5946105c1109689bc5abd77fc27b5e441ebe459418aec9eed7",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/broccoli.png",
+      "size": 55446,
+      "sha256": "8c67835cf2fc198af960f3e9f01eda167f18dc7de8e9713c5425c3f024bc9bfe",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/cabbage.png",
+      "size": 68435,
+      "sha256": "7f9f6354abefce9cd61c5eb7e65897441115b5e17f2a9f0ea6e897ed882b3276",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "9f90b8e|2026-08-26|CHO KYU HONG|feat/fe/아이콘, 폰트 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/carrot.png",
+      "size": 49202,
+      "sha256": "fd08c12dba1574c5e0ba5e149d9b2b3b66c793f384b86f37aa1ac6da2eeef83c",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/cauliflower.png",
+      "size": 39271,
+      "sha256": "cdabc6d2b5af40f35367623ff9bdce12c9800e3cbf62a8ba927af90f2f8e28e4",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/cheese.png",
+      "size": 27568,
+      "sha256": "ddf488bee70af1eb48afba547e3970f7bce0f07468765319e7cfd38ffce189e9",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/cherry.png",
+      "size": 26221,
+      "sha256": "7785a212c5ffb95078f7c838a04f8601460b2d95842f54231a56c9ebd0059d39",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/cherrytomato.png",
+      "size": 59622,
+      "sha256": "fb7012422a9667643bb2e69f0fe750cdbeb71ab7423e12eec7347c77f049fa4b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/chilipepper.png",
+      "size": 26657,
+      "sha256": "e7597cad4edb5ae7128b67062ec7a64f613c17dcea9c8c6234fc0e3262fb1503",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/chive.png",
+      "size": 70482,
+      "sha256": "791d0135d13c7ecfe290e581ee81c7cebdf9d0aeff76c77470071a7b1897ea9b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/corn.png",
+      "size": 35693,
+      "sha256": "9e78a6455d58c7259e5749e7a8d7abdaf68f6a187a1359fdff99f0e1368d1436",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/cucumber.png",
+      "size": 44907,
+      "sha256": "6a6cbf4856c5c2181fe5b538c95089b8c83a033a054b528f6fc81cb2391d4b95",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/egg.png",
+      "size": 33772,
+      "sha256": "410d8a8e1da1c978c495d2f2028d757c5a5425a90cbd8868ef1784db74ab4103",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/eggcarton.png",
+      "size": 40543,
+      "sha256": "0ffee244ca16abe9f13e2472edcff337b4d792026613e089711c7f746fe83262",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/eggplant.png",
+      "size": 26664,
+      "sha256": "b06c61c3cbcb50cf09f88dae811da96c5a9422896a7d9a538da4e5d621a2642c",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/enokimushroom.png",
+      "size": 72831,
+      "sha256": "4be9a407d6b6175bacd8ed90d6737e38cbe9977b7ca8a899b5fe7c6733b8ccc3",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/fish.png",
+      "size": 29117,
+      "sha256": "fb397b3fb2828af6a87820cfea9eeee906bf8bde3ce60ace187d95ce8deb49b4",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/garlic.png",
+      "size": 51023,
+      "sha256": "ae618613c9bb2c04ffe8aa0b903d2a4fc0d659ac329f791e56229adf1fe9207f",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/ginger.png",
+      "size": 61877,
+      "sha256": "a1c7ec21c1aa2e4e2b27fce4c6a5bf6a0ff6be8b15c8fe457e6e5d573071335b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/grape.png",
+      "size": 35441,
+      "sha256": "e0a6dec7c4bef79992e3d97572fda6f359a4f9b0ea5dbd65f6e69da28ca540b4",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/greencabbage.png",
+      "size": 68532,
+      "sha256": "af009d05c1913e7291dda8d5969740edc350bfcb59f04a16555b9862bcaddd70",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "f1fa18b|2026-08-27|CHO KYU HONG|feat/fe/서비스 소개 페이지 추가, 좋아요 비로그인 제한",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/greenonion.png",
+      "size": 45473,
+      "sha256": "02cbe5900960f45a5a0be4f7f34879d8b996c8948f10fb93ac56119d619643ac",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/honey.png",
+      "size": 34139,
+      "sha256": "e96068927e36dada522e9b99380c08a5ad1a04b210c4c5a1276ce3a8e2b0414b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/kingoystermushroom.png",
+      "size": 50021,
+      "sha256": "18b78b6584668e86b1a3c15faeb8b2cf0ede9f649478ec006b9025d20725eade",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/kiwi.png",
+      "size": 26502,
+      "sha256": "c186dc6e04ce70422bebeebc77db6f5387e6ed14bee31fd592b0c285f5f77902",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/lemon.png",
+      "size": 21268,
+      "sha256": "2e7795c3f1b4a8d905e83296f79e601af73bc72c8ffc288231cc8f8298669779",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/lettuce.png",
+      "size": 73082,
+      "sha256": "3b3951b8670acdcd7c38dfc27867b8db9c8d47558fdf7b4db8d072faab6b5531",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/lotusroot.png",
+      "size": 43953,
+      "sha256": "5d3cce659a242915a8bee49d8413e20b1b6a97ba28af246708e64284e6264eaa",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/melon.png",
+      "size": 79534,
+      "sha256": "9eca9040eb28bbdcf6a2af48225f550bd12c20ef7963a033e2e79cc4c6f2e917",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/milk.png",
+      "size": 24346,
+      "sha256": "d33f720a16a50a4a2d139aee4c68cd0564beca9e652c3d52a5a98901bf5ef44f",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/mungbean.png",
+      "size": 59818,
+      "sha256": "a05c13aa25a4acb3cc44e1af714f006e8a7f1248fa7cf47f0b6660076a02e589",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/onion.png",
+      "size": 53548,
+      "sha256": "02c2ccae0374eb437acfa4eac521483d69e36de9a592158ff968d1fb450aa7c1",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "9f90b8e|2026-08-26|CHO KYU HONG|feat/fe/아이콘, 폰트 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/orange.png",
+      "size": 30492,
+      "sha256": "6ad24a73ee12f35f13c3105920761c40b5fefc2bc6e0f7be5917af5eeddd9e1b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/oystermushroom.png",
+      "size": 75293,
+      "sha256": "06c6875f65012c2cb79eb9bf893ec876d5df35e8b2c4f7bf936d795be9c79ae5",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/peach.png",
+      "size": 31491,
+      "sha256": "63bff460969a26ba02532819c3e2a0707e4843aacf8b8db3bde24797d1cb4216",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/peanut.png",
+      "size": 59393,
+      "sha256": "a993904e75b3c51253cfbbb51cca16da6d57ba3a25603e3635c6d64fb51d538b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/pear.png",
+      "size": 55482,
+      "sha256": "41fbda7b5ad2877253a0048b7ad04bb07ee1e5aeae9b158ef252469e9f51c867",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/perilla.png",
+      "size": 58767,
+      "sha256": "eb631873c45c93b24f095675a77cec033f40cb485bf06305d8bfe02e84e52de3",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/persimmon.png",
+      "size": 28814,
+      "sha256": "ceab75c47aba049833399cbf597c55408fecd6aa0e3729f33ea38e9e922f75a3",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/potato.png",
+      "size": 49139,
+      "sha256": "950cb04e885f3e4866288a4bd5af0eea918b1d9d9b20b62ddc0a5446f0774601",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/pumpkin.png",
+      "size": 59313,
+      "sha256": "64ada7dbd4c95a2efab3a6a5c0e847155fd1618796a1be913166327b930e415b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/radish.png",
+      "size": 49964,
+      "sha256": "2c5fd1a11de9777df07f01afaa314cdee64f3b9ef1ede6773227c940b5081399",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/redbean.png",
+      "size": 47561,
+      "sha256": "3c08b2c8c446b6aa43d1f264dc7000049831ff2492e6f2c5341ec9d517511f3c",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/redpepper.png",
+      "size": 51742,
+      "sha256": "d2eb25fe7ed2d28c34949950b69ba053270c637c71762bdcc2d3f6f024ad9e57",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/rice.png",
+      "size": 32119,
+      "sha256": "d4c4c8c7a64d14e502769c5c9a19a5ee9a7ab5873368f44110adb9caf254997d",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "9f90b8e|2026-08-26|CHO KYU HONG|feat/fe/아이콘, 폰트 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/ricestalk.png",
+      "size": 43523,
+      "sha256": "16d6a0ea3c49acbdca587a70b1d219204748646cbc163dba147b38781fed4182",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/sesame.png",
+      "size": 58296,
+      "sha256": "44f0958af02ead23b17ad92d53712d065b230be6efcc0f8198aef6efa4291dc2",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/shiitake.png",
+      "size": 36803,
+      "sha256": "dbac4586000f25da50557660480ea8e01c9aa2c383434ba22c6bc1d579cb3348",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/shrimp.png",
+      "size": 28879,
+      "sha256": "288e9b01f884672e606a0af76f546e5a5ee4873b36d267e38be77f28479dbc4c",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/spinach.png",
+      "size": 67328,
+      "sha256": "26e8d9c58ab41173c812f2befea80e4f107a7e5717bcf7722281e82d5a87f8a8",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/sprout.png",
+      "size": 25542,
+      "sha256": "d6a1f7f1fb7821f8a7ef604507b950ca72994e6f0617c839f34a4f1478a7c7ee",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/strawberry.png",
+      "size": 55812,
+      "sha256": "14a5dd58baee934736caf6cfa8ce9fe2295bea7b6d9c7f63ebb5065649115574",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "9f90b8e|2026-08-26|CHO KYU HONG|feat/fe/아이콘, 폰트 수정",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/sweetpotato.png",
+      "size": 44482,
+      "sha256": "d28ce433313ce196bae75363c966a3a23768a62fd3262312790488734ac42560",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/tofu.png",
+      "size": 29069,
+      "sha256": "2d80477abedafade95f946b4d99a6c5b027d1a21524f84d03b6faffc7f2ae217",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/tomato.png",
+      "size": 55807,
+      "sha256": "124a90c7eae536dc27e68b99537f599290c6deee3a778521a6669cc89e83a89d",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/turnip.png",
+      "size": 33790,
+      "sha256": "fbdd51c59539e5198f90ad176fd82134300585714dc7e411d67fc8573f4edcdd",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/waterdropwort.png",
+      "size": 80281,
+      "sha256": "40c7c9afc63688cafdd80e5677c96799ead28d68d14313fe94e44c1f38eb690c",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/watermelon.png",
+      "size": 64275,
+      "sha256": "ef615e2e0bcdb8d8bb8ee33457b2c46c88ba1a4a5b68f8d7efc6136e6f2724ac",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/yellowpepper.png",
+      "size": 53729,
+      "sha256": "55fd57cf61101c409f30a67b231685d4664051056616d290b079c000bf25c72a",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "656493e|2026-08-26|CHO KYU HONG|feat/fe/홈화면 구조 수정, 배경 점선",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/produce-icons/zucchini.png",
+      "size": 52083,
+      "sha256": "897fbfedfb88cb31185d0f6a7374d9b7a3f85894cbd8d9094b663b108eb35560",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "d5635e2|2026-09-07|CHO KYU HONG|fix/fe/페이지 구성 수정(회의 기반)",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/source-logos/kamis.png",
+      "size": 680354,
+      "sha256": "4cd24293f93f00f4eb8db1746346b707facbecf073791de542e8e0e668072adb",
+      "category": "외부 기관 로고",
+      "addition_record": "c411286|2026-09-09|LeeJongmin|feat: 소개 히어로 떠오름 애니메이션, 데이터 출처 로고 링크, 자유게시판 카드 교체·대체 농산물 기능 제거",
+      "rights_status": "기관명 식별 가능; 최초 다운로드 경로·개별 이용조건 미확인"
+    },
+    {
+      "path": "frontend/public/source-logos/kma.png",
+      "size": 42442,
+      "sha256": "b9a116346c80d00e0fb171e0e06ce12b9a343558bd271fdcc6de5c95c070ed40",
+      "category": "외부 기관 로고",
+      "addition_record": "c411286|2026-09-09|LeeJongmin|feat: 소개 히어로 떠오름 애니메이션, 데이터 출처 로고 링크, 자유게시판 카드 교체·대체 농산물 기능 제거",
+      "rights_status": "기관명 식별 가능; 최초 다운로드 경로·개별 이용조건 미확인"
+    },
+    {
+      "path": "frontend/public/system-icons/Notification_mark.png",
+      "size": 844925,
+      "sha256": "81a404a7a729fe06d37ab9f8fb753b4e2f7d16d7225cb0beb48da048bb41997e",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "b680308|2026-08-27|LeeJongmin|feat/fe/커뮤니티 네비게이션 개편, 프로필·알림 버튼 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_01_thin_dark.png",
+      "size": 69674,
+      "sha256": "806465135f0507f18ccb2706be0985b92fdae4b0584db70bc05d78a521b32a21",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_01_thin_light.png",
+      "size": 70039,
+      "sha256": "7e78e5a0ca8d37c827d8350ee79079a55ca58ed61bfd51878d850beabfffa2f9",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_02_regular_dark.png",
+      "size": 68548,
+      "sha256": "d186eb428412a564c3ede1d74dfa3048599a75b9f0a569f5a53779843282168d",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_02_regular_light.png",
+      "size": 68925,
+      "sha256": "e4477acdda6d0eda2dda595caf4fd00fc5f17ceb9616196fedec6335193c7657",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_03_bold_dark.png",
+      "size": 68137,
+      "sha256": "adcd8ebdcb3c418657263818f1b3d90aaa1579419103090c8aa4a1258389a076",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_03_bold_light.png",
+      "size": 68699,
+      "sha256": "16e98e55b7db19c207b3423a38bcc762ceaf1a8121e2b053d31301668c561648",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_appicon_dark.png",
+      "size": 43415,
+      "sha256": "ba9ec151e475055c60babc3488412b155ce8d349f10859a58d78c20142e58613",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/png/nongdam_appicon_light.png",
+      "size": 43115,
+      "sha256": "f1bc269114287e4e2122c6ae2b4a71bf476e89ff975a193e99478a3b8377ea12",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_01_thin_dark.svg",
+      "size": 3190,
+      "sha256": "2de4fba798c4fa7ad078e7b1f4928f0bc69e65eeb26d63202db4ba5dd91bfae0",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_01_thin_light.svg",
+      "size": 3190,
+      "sha256": "0244510b9f95d280d52784516cc4872098f70047c9617db2b0f11283b3069f15",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_02_regular_dark.svg",
+      "size": 3191,
+      "sha256": "7412a9bd8afd69bbdc2ab7d0298de20ccb60f3a8fc1ed5096df5fb9d64706068",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_02_regular_light.svg",
+      "size": 3191,
+      "sha256": "81a05092a3444b67dc5e5a2a0e15bcdb513d18f3163b48de3ff4c66c41ebdb45",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_03_bold_dark.svg",
+      "size": 3189,
+      "sha256": "f46e8463ed5015da4f6cfaf9011911125ca44fbae312bc6304fd4a541d6a367b",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_03_bold_light.svg",
+      "size": 3189,
+      "sha256": "940efbe9e820cc5030c8253077cd72f5ff993391e37ec9f26c3a6674cb0d4cd3",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_appicon_dark.svg",
+      "size": 1840,
+      "sha256": "65289a16a2d6afaed4d10c1995f2038d4c086ee04c5bdacd50f30b816e569d60",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/src/assets/logo/svg/nongdam_appicon_light.svg",
+      "size": 1840,
+      "sha256": "afaf708a7f9c44591930c14f48705f5a654a48000fb6fd05c606c423db87f013",
+      "category": "프로젝트 화면 자산",
+      "addition_record": "99ee44d|2026-08-24|LeeJongmin|chore: 로고 및 디자인 에셋 파일 추가",
+      "rights_status": "팀 저장소 유입·사용 경로 확인; 커밋 기록만으로 원제작자·외부 원전을 확정하지 않음"
+    },
+    {
+      "path": "frontend/public/fonts/GmarketSansTTFBold.ttf",
+      "size": 2511976,
+      "sha256": "ff7c354dd1a324e4cecc1223c4f71e74fa81be7027e0c7f6324c475909cacefc",
+      "category": "외부 폰트(공식 배포본)",
+      "addition_record": "https://corp.gmarket.com/fonts/GmarketSansTTF.zip",
+      "rights_status": "공식 TTF 원본; 폰트 내부 LICENSE 전문을 OFL.txt로 동봉"
+    },
+    {
+      "path": "frontend/public/fonts/GmarketSansTTFLight.ttf",
+      "size": 2413604,
+      "sha256": "7e8e8c70349ed94acf3ea4c6962a56417fdfa0a8803bc6cf9dc36324d5656849",
+      "category": "외부 폰트(공식 배포본)",
+      "addition_record": "https://corp.gmarket.com/fonts/GmarketSansTTF.zip",
+      "rights_status": "공식 TTF 원본; 폰트 내부 LICENSE 전문을 OFL.txt로 동봉"
+    },
+    {
+      "path": "frontend/public/fonts/GmarketSansTTFMedium.ttf",
+      "size": 2417020,
+      "sha256": "c6b9a2c10bfdb55975948ce191f9cf638955b5cfdc99149969add5b579262fc1",
+      "category": "외부 폰트(공식 배포본)",
+      "addition_record": "https://corp.gmarket.com/fonts/GmarketSansTTF.zip",
+      "rights_status": "공식 TTF 원본; 폰트 내부 LICENSE 전문을 OFL.txt로 동봉"
+    }
+  ],
+  "scope": "SSAFY export review copy; no public release approval asserted",
+  "user_reported_origin": {
+    "date": "2026-11-23",
+    "statement": "프론트 담당자가 만든 이모티콘·페이지용 이미지는 AI로 제작한 것으로 사용자 설명(2026-11-23). 개별 파일의 제작 기록까지 대조한 결과는 아니며, 외부 기관 로고·폰트에는 적용하지 않는다.",
+    "status": "user_understanding_not_individual_file_verification"
+  }
+}
