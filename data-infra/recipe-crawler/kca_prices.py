@@ -17,7 +17,7 @@ import re
 import statistics
 from collections import defaultdict
 
-SRC = r"C:/Users/SSAFY/Downloads/한국소비자원_생필품 가격 정보_20260828.csv"
+SRC = "한국소비자원_생필품 가격 정보_20260828.csv"  # 내려받은 CSV 경로로 바꿔서 사용
 
 # 상품명 끝 괄호의 용량. "(1.8L)" "(300g)" "(2*180g)" "(500ml)" 등.
 RE_SIZE = re.compile(

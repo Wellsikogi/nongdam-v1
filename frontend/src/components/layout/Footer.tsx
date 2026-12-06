@@ -40,7 +40,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-5.5 border-t border-hairline pt-4.5 text-[12.5px] leading-relaxed text-on-dark-3">
-          농담 — 농산물 단기 가격 예측 서비스 · SSAFY S15P21B108
+          농담 — 농산물 단기 가격 예측 서비스
           <br />
           가격 데이터: 한국농수산식품유통공사(KAMIS) · 기상 데이터: 기상청
         </p>
